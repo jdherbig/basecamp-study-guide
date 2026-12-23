@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Herbig Group | Base Camp Day 2 • Team prep and study guide</title>
+<style>:root{
+  --ink:#1f3433; --quiet:#536965; --line:#d5dcd5; --paper:#fbfaf5; --accent:#075f52; --wash:#e4efea;
+  --bar:63px; --reading:1.21rem; --serif:Georgia,"Times New Roman",serif;
+  font:16px/1.54 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);
+  scroll-padding-top:calc(var(--bar) + 1.5rem);
+}
+*{box-sizing:border-box}
+.volume-2{--accent:#914425;--wash:#f6eae0}
+body,h1,h2,h3,p,dl,dd{margin:0}
+body{overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+button,input{font:inherit;color:inherit;background:transparent;cursor:pointer;border:0;padding:0}
+button{line-height:1.3}
+button,a,summary{touch-action:manipulation}
+svg{flex:none}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #b76712;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+.skip{position:fixed;left:1rem;top:-6em;background:white;padding:.65rem 1rem;z-index:5}
+.skip:focus{top:.5rem}
+.bar{position:sticky;top:0;background:var(--paper);z-index:3}
+.bar-inner,.shell{max-width:1250px;margin:auto;padding-inline:clamp(1rem,4vw,4rem)}
+.bar-inner,.row,.brand,.tools,.icon-button,#find,.find-row,.eyebrow,.overline,footer,footer a,.cross,.back,.book-jump{display:flex;align-items:center}
+.bar-inner{height:calc(var(--bar) - 2px);gap:1rem}
+.brand,.book-jump,.cross,footer a,.back{gap:.55rem;text-decoration:none}
+.brand{font:700 1.18rem var(--serif);letter-spacing:-.035em;color:#163e37}
+.brand svg{width:26px;height:26px}
+.tools{margin-left:auto;gap:.45rem}
+#find,.icon-button,.small{font-size:.9rem;font-weight:600;border-radius:.45rem}
+.icon-button{width:40px;height:40px;justify-content:center}
+#type{font:700 1.15rem var(--serif)}
+#find{border:1px solid #b7c7be;color:#35574f;gap:.5rem;padding:.48rem .6rem;font-weight:500}
+kbd{margin-left:2rem;background:#f0f1ea;border:1px solid var(--line);border-radius:4px;padding:0 .35rem}
+.icon-button:hover,.small:hover,#find:hover,.icon-button[aria-pressed=true]{background:var(--wash)}
+#menu,.js-only:not(.on){display:none}
+.meter{height:2px;background:var(--line)}
+#progress{height:100%;background:var(--accent);transform:scaleX(0);transform-origin:left}
+.shell{display:grid;grid-template-columns:clamp(230px,23vw,282px) minmax(0,1fr);gap:clamp(2.5rem,5vw,5.2rem)}
+aside{height:calc(100vh - var(--bar));height:calc(100dvh - var(--bar));position:sticky;top:var(--bar);border-right:1px solid var(--line);overflow:auto;scrollbar-width:thin;scrollbar-color:#c2cfc5 transparent}
+nav{padding:2rem 1.2rem 2.5rem 0}
+.toc-group+.toc-group,.cross{border-top:1px solid var(--line);margin-top:1.3rem;padding-top:1.3rem}
+.toc-group h2{font:700 1.18rem/1.3 var(--serif);letter-spacing:-.025em;margin:.25rem 0 .7rem}
+.toc-group a{padding:.56rem .6rem;display:grid;grid-template-columns:1.65rem 1fr;line-height:1.35;font-size:.9rem;gap:.25rem;border-radius:.45rem;color:#425754;text-decoration:none}
+.ordinal{color:var(--accent);font-size:.82rem;font-weight:650;letter-spacing:.03em;font-variant-numeric:tabular-nums}
+.toc-group a:hover,.toc-group a[aria-current]{background:var(--wash);color:var(--accent)}
+.toc-group a[aria-current]{font-weight:650;box-shadow:inset 3px 0 var(--accent)}
+.cross,.back,footer a,.small{font-weight:600;font-size:.9rem;color:var(--accent)}
+main{padding:2rem 0 3rem;min-width:0}
+.cover{isolation:isolate;position:relative;border-radius:.8rem;background:#123d39;color:#fff9e8;overflow:hidden}
+.vista{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.cover-copy{padding:clamp(1.35rem,3vw,2.3rem);min-height:192px;display:flex;flex-direction:column;justify-content:center}
+.eyebrow,.overline{font-size:.725rem;line-height:1.4;font-weight:700;color:var(--accent);letter-spacing:.105em;text-transform:uppercase;gap:.5rem}
+.cover .eyebrow{color:#fed69a}
+h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.04em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.38rem,4.5vw,3.6rem);margin:.6rem 0 .55rem}
+.cover-copy p{font-size:.96rem;color:#eeeee0}
+.book-strip{display:flex;gap:1rem;margin-top:1rem}
+.book-jump{padding:.95rem 1.05rem;flex:1;color:var(--accent);background:var(--wash);justify-content:space-between;border-radius:.6rem}
+.book-jump strong{font:700 1.2rem/1.2 var(--serif);letter-spacing:-.02em;display:block;margin-top:.35rem}
+.book-jump svg{width:23px;height:23px}
+article{margin:clamp(2.8rem,5vw,5rem) auto 0;max-width:740px}
+article+article{border-top:1px solid #afc0b8;padding-top:clamp(2.8rem,5vw,5rem)}
+.chapter-head{margin-bottom:1.4rem}
+.overline{justify-content:space-between;flex-wrap:wrap;gap:.45rem .75rem;margin-bottom:.85rem}
+.time{font-weight:500;letter-spacing:0;text-transform:none;color:var(--quiet);font-size:.87rem}
+h2{font-size:clamp(2.1rem,4vw,3.15rem)}
+article p,dd{font:var(--reading)/1.67 var(--serif);white-space:pre-line}
+.lead{font-size:calc(var(--reading) * 1.15);line-height:1.52;color:var(--accent);text-wrap:pretty}
+.part,.example,.quiz{margin-top:2.2rem}
+.part h3,.note h3{font-size:calc(var(--reading) * 1.08);line-height:1.3;letter-spacing:-.025em;margin-bottom:.6rem;text-wrap:balance}
+.example,.note{background:var(--wash);border-left:3px solid var(--accent);padding:1.45rem 1.65rem;border-radius:0 .6rem .6rem 0}
+.example h3{margin-bottom:.55rem}
+.example p,.answer p,dd{font-size:calc(var(--reading) * .94)}
+.quiz{padding-top:.25rem}
+.row,footer{justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.row{padding-bottom:.85rem}
+.row h3{font:700 1.45rem var(--serif);letter-spacing:-.03em}
+.small{padding:.6rem}
+details{border-top:1px solid var(--line)}
+details:last-child,.refs{border-bottom:1px solid var(--line)}
+summary{display:flex;align-items:baseline;gap:1rem;padding:1.1rem .25rem;font-weight:600;font-size:calc(var(--reading) * .88);line-height:1.45}
+summary::after{content:"+";margin-left:auto;font-size:1.25rem;line-height:1;color:var(--accent)}
+[open]>summary::after{content:"−"}
+summary:hover{color:var(--accent)}
+.answer{padding:.15rem 1.75rem 1.25rem 2.4rem}
+.answer p{margin-top:.3rem}
+footer{margin-top:4.5rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+footer .cross{margin:0;border:0;padding:0}
+.back{margin-top:1.15rem;width:fit-content}
+.review-intro{margin:1.25rem 0}
+.record article h2{font-size:clamp(1.9rem,3vw,2.4rem)}
+.note,.refs{margin-top:1.5rem}
+.note h3{margin: .65rem 0 1rem}
+.source,.quiet{font:1rem/1.55 "Segoe UI",system-ui,sans-serif;color:var(--quiet)}
+.quiet{margin-top:.75rem}
+dt{font-weight:650;margin-top:.85rem;font-size:.91rem;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.94rem;margin-bottom:1rem}
+th,td{text-align:left;padding:.55rem .3rem;border-bottom:1px solid var(--line)}
+th:last-child,td:last-child{text-align:right;width:31%;font-variant-numeric:tabular-nums}
+#coverage{max-width:740px;margin:4rem auto}
+#coverage th:last-child,#coverage td:last-child{width:59%;text-align:left}
+#coverage h2{font-size:1.8rem;margin-bottom:1.25rem}
+#coverage tr{break-inside:avoid}
+#coverage td{vertical-align:top}
+dialog{top:9vh;margin:0 auto;max-width:min(610px,94vw);width:100%;padding:0;background:var(--paper);border:none;border-radius:1rem;color:var(--ink);box-shadow:0 18px 85px #102b3247;max-height:80vh}
+dialog::backdrop{background:#0c262767}
+.find-row{gap:.65rem;padding:.65rem 1rem;border-bottom:1px solid var(--line)}
+#query{padding:.5rem;font-size:1.1rem;flex:1;min-width:0;cursor:text}
+#status{margin:1rem;font-size:.85rem;color:var(--quiet)}
+#results{overflow:auto;max-height:52vh}
+#results a{display:block;padding:.75rem 1rem;border-top:1px solid var(--line);text-decoration:none;font-size:.94rem;color:var(--ink)}
+#results a:hover,#results a:focus-visible{box-shadow:inset 3px 0 var(--accent);background:var(--wash);outline-offset:-3px}
+#results strong{display:block;color:var(--accent);font-size:.8rem;margin-bottom:.3rem}
+mark,.found{background:#ffdfa4;color:#233331}
+@media(max-width:970px){
+ .shell{display:block;max-width:828px}
+ aside{position:static;height:auto;border:none}
+ .active aside{display:none;position:fixed;top:var(--bar);left:0;bottom:0;width:min(365px,100%);padding:0 1.3rem;background:var(--paper);z-index:2;box-shadow:25px 25px 50px #0a2c3024;overscroll-behavior:contain}
+ .active aside.show{display:block}
+ #menu.on{display:flex}
+ main{padding-top:1.3rem}
+ nav{padding-right:0}
+}
+@media(max-width:680px){
+ :root{--bar:56px;--reading:1.13rem}
+ .bar-inner,.tools{gap:.2rem}
+ #find{width:38px;height:40px;justify-content:center;padding:0;border-color:transparent}
+ #find span,kbd{display:none}
+ .brand{font-size:1.08rem;gap:.38rem}
+ .brand svg{width:21px;height:21px}
+ .cover-copy{min-height:165px;background:linear-gradient(90deg,#123d39 0%,#123d39b8 46%,transparent 87%);padding:1rem 1.15rem}
+ .vista{width:100%;height:auto;min-height:100%;left:auto;right:-23px}
+ .book-strip{gap:.55rem}
+ .book-jump{padding:.85rem;align-items:flex-start}
+ .book-jump svg{display:none}
+ .book-jump strong{font-size:1.05rem}
+ .eyebrow,.overline{font-size:.68rem}
+ .example,.note{padding:1.15rem}
+ .example,.quiz,.part{margin-top:1.7rem}
+ .answer{padding-right:.5rem}
+ summary{gap:.75rem}
+ .row{gap:.2rem}
+}
+@media(max-width:400px){
+ .bar-inner{padding-inline:.5rem}
+ .brand svg{display:none}
+ .book-jump{padding:.75rem .65rem}
+ .book-jump .eyebrow{letter-spacing:.04em}
+ .cover-copy{background:linear-gradient(90deg,#123d39 0%,#123d39bd 49%,transparent 100%)}
+}
+@media(max-width:570px){
+ .cover-copy{background:linear-gradient(90deg,#123d39 0%,#123d39c9 50%,#123d3988 70%,transparent 92%)}
+ .record h1{max-width:6.5em}
+ .cover-copy p{font-size:.91rem}
+ .book-jump strong{font-size:1rem}
+}
+@media(max-width:355px){
+ .cover h1{font-size:2rem}
+ .cover-copy p{font-size:.8rem}
+ .book-strip{display:grid}
+ .book-jump svg{display:block}
+}
+@media print{
+ :root{--reading:11.5pt;color:#111;background:white}
+ .bar,aside,.js-only.on,.skip,.vista,.book-strip,.back,footer,dialog,summary::after{display:none!important}
+ .shell{display:block;padding:0}
+ main{padding:0}
+ .cover{background:none;color:#111}
+ .cover-copy{padding:0;min-height:0}
+ .cover-copy p,.cover .eyebrow{color:#111}
+ h1{font-size:24pt}
+ article{max-width:none;margin-top:2em}
+ article+article{border:none;break-before:page;margin-top:0;padding-top:0}
+ .chapter-head,h3,dt{break-after:avoid}
+ .example,details,.note,dd{break-inside:avoid}
+ p{widows:3;orphans:3}
+ .part,.quiz,.example{margin-top:1.1rem}
+ .answer,.note,.example{padding:.5rem}
+ details>*,details::details-content{display:block;content-visibility:visible}
+ h2,.record article h2{font-size:21pt}
+}
+</style>
+<style>
+#prep{font:1rem/1.45 "Segoe UI",system-ui,sans-serif;margin-bottom:3rem}
+#prep .brief{background:#123e39;color:#fff;border-radius:14px;padding:clamp(1rem,3vw,2rem)}
+#prep .stamp{font-size:.76em;font-weight:700;letter-spacing:.1em;color:#cbe6c5}
+#prep h1{font:normal clamp(1.9rem,3.8vw,2.9rem)/1.06 Georgia,serif;color:inherit;margin:.3em 0}
+#prep p{font:inherit;margin:.4em 0;color:inherit}
+#prep .quick,.return-prep{display:flex;gap:.4em 1.1em;flex-wrap:wrap;margin:1.1em 0;font-size:.93em}
+#prep .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#prep .pick{border:1px solid #cddcd4;background:#fff;border-radius:12px;padding:1em;display:flex;flex-direction:column}
+#prep .pick:has(:checked),#prep .pick:target,.part:target{outline:2px solid #146550;outline-offset:3px}
+#prep h3{font:650 1.04em/1.3 "Segoe UI",system-ui,sans-serif;margin:0 0 .35em}
+#prep input{margin:0 .4em 0 0;accent-color:#075f52}
+#prep label{cursor:pointer}
+#prep .pick p{margin:0 0 .6em;font-size:.96em}
+#prep .lead b{color:#894123}
+#prep .jump{border-top:1px solid var(--line);padding-top:.6em;margin-top:auto;display:block;font-size:.94em}
+#prep small{display:block;font-weight:650;color:var(--quiet)}
+#prep .samples{background:#e4efea;margin:1.25em 0;padding:1em;border-radius:10px}
+#prep h2{font:normal 1.65em Georgia,serif;margin:.4em 0}
+#prep .prompt{font-weight:600;margin-top:.8em}
+#prep .answer{border-bottom:1px solid #829e97;min-height:2em;white-space:pre-wrap;overflow-wrap:anywhere}
+#prep .up{display:inline-block;margin-top:1em}
+@media(max-width:680px){#prep .choices{grid-template-columns:1fr}}
+@page{size:letter;margin:.45in}
+@media print{
+main>:not(#prep),#prep .quick,#prep .up,.return-prep{display:none!important}
+#prep{font:10pt/1.18 Arial,sans-serif;margin:0}
+#prep .brief,#prep .samples{color:black;background:white;padding:0}
+#prep .stamp,#prep .jump{color:#111}
+#prep h1{font-size:20pt;margin:.18em 0}
+#prep .choices{grid-template-columns:1fr 1fr;gap:5pt;margin-top:7pt}
+#prep .pick{padding:6pt;break-inside:avoid;border-radius:3pt}
+#prep .pick p{margin-bottom:3pt}
+#prep .jump{font-size:9pt;padding-top:2pt;text-decoration:none}
+#prep .jump small{font-size:9pt;display:inline;margin-right:.5em}
+#prep .jump span{display:none}
+#prep .samples{margin:7pt 0}
+#prep .prompt{margin-top:5pt}
+#prep .answer{min-height:20pt}
+#prep h2{font-size:14pt}
+}
+</style></head>
+<body id="top" class="reader">
+<a class="skip" href="#main">Skip to reading</a>
+<header class="bar">
+  <div class="bar-inner">
+    <button id="menu" class="icon-button js-only" aria-expanded="false" aria-controls="contents" aria-label="Table of contents"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a class="brand" href="#top"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 4v14c3 0 7 0 10 2 3-2 7-2 10-2V4c-3 0-7 0-10 2Zm0 0v14"/></svg><span>Day 2 prep</span></a>
+    <div class="tools js-only">
+      <button id="find" aria-label="Search" aria-haspopup="dialog"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Zm-2 4.5 6 6"/></svg><span>Search</span><kbd>/</kbd></button>
+      <button id="type" class="icon-button" aria-label="Larger text" title="Larger text" aria-pressed="false">Aa</button>
+      <button id="print" class="icon-button" aria-label="Print" title="Print"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6v-7Zm11-3h1"/></svg></button>
+    </div>
+  </div>
+  <div class="meter" aria-hidden="true"><div id="progress"></div></div>
+</header>
+<div class="shell">
+  <aside id="contents"><nav aria-label="Table of contents"><div class="toc-group volume-1"><div class="eyebrow">Book 1</div><h2>Peak Performance</h2><a href="#b1-c1" data-target="b1-c1">
+                <span class="ordinal">01</span><span>How flexible guidance beats rigid frameworks for business growth</span></a><a href="#b1-c2" data-target="b1-c2">
+                <span class="ordinal">02</span><span>How do people drive business growth?</span></a><a href="#b1-c3" data-target="b1-c3">
+                <span class="ordinal">03</span><span>Purpose as the North Star of Business Strategy</span></a><a href="#b1-c4" data-target="b1-c4">
+                <span class="ordinal">04</span><span>How documented processes create scalable business value</span></a><a href="#b1-c5" data-target="b1-c5">
+                <span class="ordinal">05</span><span>How leaders drive team performance</span></a><a href="#b1-c6" data-target="b1-c6">
+                <span class="ordinal">06</span><span>How does profit emerge from organizational health rather than direct pursuit?</span></a></div><div class="toc-group volume-2"><div class="eyebrow">Book 2</div><h2>Enjoy the Climb</h2><a href="#b2-c1" data-target="b2-c1">
+                <span class="ordinal">01</span><span>Why adopt a shared business framework?</span></a><a href="#b2-c2" data-target="b2-c2">
+                <span class="ordinal">02</span><span>How do companies actually function day to day?</span></a><a href="#b2-c3" data-target="b2-c3">
+                <span class="ordinal">03</span><span>How does the Pinnacle model adapt to specific business needs?</span></a><a href="#b2-c4" data-target="b2-c4">
+                <span class="ordinal">04</span><span>How do people shape business success</span></a><a href="#b2-c5" data-target="b2-c5">
+                <span class="ordinal">05</span><span>How does a company connect daily work to long term vision?</span></a><a href="#b2-c6" data-target="b2-c6">
+                <span class="ordinal">06</span><span>How do simple checklists improve business consistency?</span></a><a href="#b2-c7" data-target="b2-c7">
+                <span class="ordinal">07</span><span>Measuring Success Through Structure</span></a><a href="#b2-c8" data-target="b2-c8">
+                <span class="ordinal">08</span><span>How does profit drive organizational health?</span></a><a href="#b2-c9" data-target="b2-c9">
+                <span class="ordinal">09</span><span>How does the Pinnacle system help a team move from base camp to the summit?</span></a></div><a class="cross" href="#prep">Back to Day 2 prep</a></nav></aside>
+  <main id="main" tabindex="-1"><section id="prep">
+<div class="brief"><div class="stamp">HERBIG GROUP &nbsp; / &nbsp; BASE CAMP DAY 2</div>
+<h1>Bring one example from work</h1>
+<p>Choose <strong>one topic</strong> that fits your work, whatever your role. Spend about 10 minutes reading the linked section or the matching book passage. Then take 5 minutes to prepare one example and a question for leadership.</p></div>
+<div class="quick"><a href="#notes">My notes ↓</a> <a href="#library">Full study guide ↓</a> <span>Chapter quizzes are optional.</span></div>
+<div class="choices"><section class="pick" id="pick1"><h3><label><input type="radio" name="topic" value="1">01 &nbsp;A recurring obstacle</label></h3>
+<p>What happened, how often and what did it cost in time or rework?</p><p class="lead"><b>Leadership</b> &nbsp;Use the evidence to choose which obstacle to tackle first.</p>
+<a class="jump" href="#b1-c5-part-4"><small>Peak Performance · Guide Ch. 5</small>Confronting brutal facts directly <span aria-hidden="true">→</span></a></section><section class="pick" id="pick2"><h3><label><input type="radio" name="topic" value="2">02 &nbsp;A customer story</label></h3>
+<p>Describe a customer need and the difference our work made.</p><p class="lead"><b>Leadership</b> &nbsp;Test whether the proposed purpose captures that benefit.</p>
+<a class="jump" href="#b1-c3-part-5"><small>Peak Performance · Guide Ch. 3</small>Crafting an Authentic Purpose Statement <span aria-hidden="true">→</span></a></section><section class="pick" id="pick3"><h3><label><input type="radio" name="topic" value="3">03 &nbsp;A handoff between roles</label></h3>
+<p>Where did work stall? What would show the next role had accepted it?</p><p class="lead"><b>Leadership</b> &nbsp;Choose an accountable role and a measure of successful transfer.</p>
+<a class="jump" href="#b2-c4-part-5"><small>Enjoy the Climb · Guide Ch. 4</small>Clarifying functional ownership <span aria-hidden="true">→</span></a></section><section class="pick" id="pick4"><h3><label><input type="radio" name="topic" value="4">04 &nbsp;A step toward a goal</label></h3>
+<p>Name one longer-term goal. What could your team do next?</p><p class="lead"><b>Leadership</b> &nbsp;Set a milestone and a way to measure progress.</p>
+<a class="jump" href="#b2-c5-part-2"><small>Enjoy the Climb · Guide Ch. 5</small>The Two Page Strategic Plan <span aria-hidden="true">→</span></a></section><section class="pick" id="pick5"><h3><label><input type="radio" name="topic" value="5">05 &nbsp;A priority with a finish line</label></h3>
+<p>For a 30-day Scramble Rock, what counts as done? Bring evidence or flag a gap.</p><p class="lead"><b>Leadership</b> &nbsp;Review the 30-day result separately from the guide’s 90-day Rocks.</p>
+<a class="jump" href="#b2-c5-part-4"><small>Enjoy the Climb · Guide Ch. 5</small>Breaking Down Goals into Rocks <span aria-hidden="true">→</span></a></section><section class="pick" id="pick6"><h3><label><input type="radio" name="topic" value="6">06 &nbsp;A meeting that stalls</label></h3>
+<p>Which recurring agenda item ends without a clear decision?</p><p class="lead"><b>Leadership</b> &nbsp;Define the decision needed and which role records the outcome.</p>
+<a class="jump" href="#b2-c7-part-4"><small>Enjoy the Climb · Guide Ch. 7</small>Meetings require structure and focus <span aria-hidden="true">→</span></a></section></div>
+<div class="samples"><b>Two sample responses</b>
+<p><strong>Obstacle</strong> &nbsp; Three incomplete requests cost an hour of rework last week. Could we test a required field first?</p>
+<p><strong>Meeting</strong> &nbsp; Two planning calls ended without a delivery date. Could scheduling confirm the date and record it before we close?</p></div>
+<section id="notes"><h2>My example for Day 2</h2>
+<p>Leave out names, personal ratings and confidential details. <strong>Notes are not saved.</strong> Print before closing or refreshing. Use your browser’s Print command for this prep sheet.</p><div class="prompt" id="prompt0">My topic and what I observed</div><div class="answer" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="prompt0"></div><div class="prompt" id="prompt1">Why it matters and what evidence I have</div><div class="answer" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="prompt1"></div><div class="prompt" id="prompt2">The decision or next step I want to discuss</div><div class="answer" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="prompt2"></div><a class="up" href="#prep">↑ Return to topics</a></section></section>
+    <section class="cover" id="library">
+        <svg aria-hidden="true" class="vista" preserveAspectRatio="xMaxYMid slice" viewBox="0 0 820 216" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0.9" y2="1">
+    <stop stop-color="#0e3837"/><stop offset=".6" stop-color="#1b5751"/><stop offset="1" stop-color="#91a78d"/>
+  </linearGradient>
+  <linearGradient id="veil"><stop stop-color="#123d39"/><stop offset=".34" stop-color="#123d39" stop-opacity=".96"/><stop offset=".82" stop-color="#123d39" stop-opacity="0"/></linearGradient>
+  <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe3a7"/><stop offset="1" stop-color="#f4a757"/></linearGradient>
+  <pattern id="hatch" width="6" height="5" patternUnits="userSpaceOnUse"><path stroke="#fff7cb" opacity=".25" d="M0 0h6"/></pattern>
+  <g id="pine"><path d="M-2 0v-19l-14 5 12-20-9 3 11-20-7 4 9-22 9 22-7-4 11 20-9-3 12 20-14-5V0Z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h820v216H0Z"/>
+<circle cx="653" cy="96" r="58" fill="url(#dusk)"/>
+<g fill="none" stroke="#ffdfa0" opacity=".32">
+ <circle cx="653" cy="96" r="66"/><circle cx="653" cy="96" r="81"/><circle cx="653" cy="96" r="103"/>
+ <path d="M542 88h89m-67-4h26m62-14h160m-135-5h68m-21-17h63M510 107h120m-32-6h59"/>
+</g>
+<path fill="#e6bd80" d="m466 139 88-45 33 9 17-7 18 8 45-20 63 21 90 15v96H466Z"/>
+<path fill="#c78150" d="m422 152 68-45 26-4 29-21 26 24 26 7 31 15 49-27 38 22 72-27 33 16v104H422Z"/>
+<path fill="#628475" d="M423 165q98-42 132-38t92 11l46-17 24-14 37-17 66 21v105H423Z"/>
+<path fill="#35645d" d="m312 154 56-50 68-18 54 17 35 21 17-6 13 5 33 12 19 17 83-18 53-29 77-15v126H312Z"/>
+<path fill="url(#hatch)" d="m312 154 56-50 68-18 54 17 35 21 17-6 13 5 33 12 19 17 83-18 53-29 77-15v126H312Z"/>
+<path fill="#254f48" d="m407 164 58-36 66 17 46-4 40 19 57-8 69-16 77-36v116H407Z"/>
+<path fill="#82a198" d="M463 164h312l45 52H370Z"/>
+<path fill="#edbd79" d="M629 164h48l-35 4h24l-1 2-30 1 22 3-6 2-25 1 26 3-40 7 19 3-86 14 8-11 44-10 15-2-6-2 24-6-15-3 34-2Z"/>
+<path fill="none" stroke="#255a55" opacity=".8" d="M535 167h105m-33 4h51m-25 1h84m-27 5H566m-10 6h85m-45 6h70m-123 5h86m-40 4h150"/>
+<path fill="#123c38" d="M261 119q98-39 199 12l76 28 58 13-45 3 28 4-34 11-79 6-20 20H261Zm391 47q79-19 168-54v104H572l83-19 64-11-16-7 39-6Z"/>
+<g fill="#0c332f">
+ <use href="#pine" transform="translate(753 165) scale(.7)"/><use href="#pine" transform="translate(773 164) scale(1.08)"/><use href="#pine" transform="translate(803 177) scale(1.92)"/>
+ <use href="#pine" transform="translate(719 158) scale(.37)"/><use href="#pine" transform="translate(730 161) scale(.64)"/>
+ <use href="#pine" transform="translate(470 157) scale(1.35)"/><use href="#pine" transform="translate(497 166) scale(.95)"/><use href="#pine" transform="translate(511 165) scale(.55)"/>
+</g>
+<g fill="none" stroke="#173d3c" stroke-linecap="round" stroke-width="2">
+ <path d="M632 65q7 0 12 5 3-6 9-8m8 14q5 1 7 4 4-5 7-5"/>
+</g>
+<path fill="url(#veil)" d="M0 0h820v216H0Z"/>
+</svg>
+
+        <div class="cover-copy"><div class="eyebrow">15 chapters</div><h1>Study guide</h1>
+        <p>54 min read &nbsp; · &nbsp; 45 questions</p></div>
+    </section>
+    
+    <div class="book-strip"><a class="book-jump volume-1" href="#b1-c1">
+        <span><span class="eyebrow">Book 1 &nbsp; / &nbsp; 6 chapters</span><strong>Peak Performance</strong></span>
+        <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="book-jump volume-2" href="#b2-c1">
+        <span><span class="eyebrow">Book 2 &nbsp; / &nbsp; 9 chapters</span><strong>Enjoy the Climb</strong></span>
+        <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+    <article id="b1-c1" tabindex="-1" class="volume-1">
+      <header class="chapter-head">
+        <div class="overline"><span>Peak Performance &nbsp;/&nbsp; Chapter 1</span><span class="time">5 min read</span></div>
+        <h2><span data-field="title">How flexible guidance beats rigid frameworks for business growth</span></h2>
+      </header><p class="lead"><span data-field="lead">The central idea is that businesses need adaptable, principle based support rather than pre-packaged operating frameworks. This approach allows leaders to solve unique problems and reach ambitious goals through tailored strategies and expert human insight.</span></p><section id="b1-c1-part-1" class="part"><h3><span data-field="parts.0.heading">Defining the Pinnacle Model</span></h3><p><span data-field="parts.0.body">The author introduces a business support model that prioritizes strategy over standard operations. It positions itself as a guide service rather than a pre-packaged operating framework. The goal is to help companies reach their highest potential by combining operational efficiency with bold strategic vision. This differs from typical frameworks that offer one size fits all solutions. The model emphasizes custom fitting tools for each specific organizational need.</span></p></section><section id="b1-c1-part-2" class="part"><h3><span data-field="parts.1.heading">The Five Core Principles</span></h3><p><span data-field="parts.1.body">Five principles form the framework: people, purpose, playbooks, performance, and profits. Mastering the initial four elements positions profit, rather than revenue, as the likely outcome. This approach offers a systematic method for assessing business health. It goes beyond simple numbers to include culture, strategy, and specific operational requirements within each organization.</span></p></section><section id="b1-c1-part-3" class="part"><h3><span data-field="parts.2.heading">Case Study of Real Estate Growth</span></h3><p><span data-field="parts.2.body">A commercial real estate firm serves as a primary example of this approach. The company wanted to grow beyond its current success. The guide helped them identify a better way to raise capital. Instead of chasing individual deals, they created a dedicated fund.</span></p></section><section id="b1-c1-part-4" class="part"><h3><span data-field="parts.3.heading">Critique of Prescriptive Systems</span></h3><p><span data-field="parts.3.body">The author criticizes standard operating systems for being too rigid. These systems impose fixed structures that may not fit every company. They often start with the same priorities regardless of client needs. The proposed alternative is a principle based approach that adapts to the specific situation. This method allows for flexibility and evolution as the business changes. It treats the organization as a unique entity rather than a standard case.</span></p></section><section id="b1-c1-part-5" class="part"><h3><span data-field="parts.4.heading">The Role of the Guide</span></h3><p><span data-field="parts.4.body">The guide is the central figure in this model. They are not just implementers of pre-packaged operating frameworks but strategic partners. Their job is to help leaders see the path to their goals. They ask difficult questions and facilitate deep thinking. The guide brings a wide range of tools and experience. They help the team extract their own wisdom and apply it to current challenges. This human element is considered more valuable than any single tool.</span></p></section><section id="b1-c1-part-6" class="part"><h3><span data-field="parts.5.heading">Continuous Evolution and Adaptation</span></h3><p><span data-field="parts.5.body">Businesses must evolve to stay relevant and competitive. The author emphasizes that static systems lead to stagnation. Companies need to constantly improve their processes and strategies. This requires a mindset of continuous learning and adaptation. The guide helps facilitate this change by introducing new tools and perspectives. The goal is to keep the business moving upward toward its pinnacle.</span></p></section><section id="b1-c1-part-7" class="part"><h3><span data-field="parts.6.heading">Categorizing Controllable Factors</span></h3><p><span data-field="parts.6.body">Leaders often waste energy worrying about external threats like market shifts or regulatory changes. A practical step involves listing items the team can influence and those it cannot. This distinction prevents paralysis by focusing efforts on internal variables such as service quality or operational speed. By directing attention exclusively to controllable elements, organizations maintain momentum despite external chaos. This method helps teams prioritize actions that directly impact their immediate path forward. It reduces stress by acknowledging limits while empowering staff to act decisively on what is within their reach. This clarity supports sustained progress toward strategic goals without distraction from uncontrollable events.</span></p></section><section id="b1-c1-part-8" class="part"><h3><span data-field="parts.7.heading">The Operational Cadence</span></h3><p><span data-field="parts.7.body">This framework operates on a defined cadence to drive advancement. The process starts with a base camp phase lasting two to three days, during which executives establish their ultimate objective and trace back to uncover tactics and short term targets. Subsequent quarterly gatherings serve to evaluate momentum and chart the upcoming period, while a yearly meeting examines total organizational wellness and direction. Within this structure, operational precision functions as the foundational floor rather than the ultimate endpoint, enabling managers to prioritize elevated development.</span></p></section><section class="example" id="b1-c1-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A marketing agency struggles with retention. The guide asks which issue blocks growth most. Staff cite overlapping duties. The team selects a role definition tool to clarify boundaries. This fits their need for clarity. Response times drop twenty percent. Satisfaction rises. Burnout falls. A fixed program would have ignored this specific bottleneck. The tailored approach solves the actual problem.</span></p></section>
+        <section class="quiz" id="b1-c1-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b1-c1-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the core difference between a prescriptive system and a principle based approach?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">Prescriptive systems use fixed tools and standard steps, while principle based approaches adapt tools and strategies to the specific needs and context of each individual business.</span></p></div>
+            </details><details class="question" id="b1-c1-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">How does the author define the relationship between the first four principles and profits?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">The author states that excelling in people, purpose, playbooks, and performance creates the necessary foundation for profits to follow naturally as a result of strong organizational health.</span></p></div>
+            </details><details class="question" id="b1-c1-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">Why is the guide considered more important than the specific tools used?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">The guide provides the expertise to select the right tools for the specific situation and helps leaders think strategically, whereas tools alone do not provide the necessary context or direction.</span></p></div>
+            </details></section></article><article id="b1-c2" tabindex="-1" class="volume-1">
+      <header class="chapter-head">
+        <div class="overline"><span>Peak Performance &nbsp;/&nbsp; Chapter 2</span><span class="time">5 min read</span></div>
+        <h2><span data-field="title">How do people drive business growth?</span></h2>
+      </header><p class="lead"><span data-field="lead">People are the primary resource for scaling. Leaders should prioritize hiring and culture before strategy. This approach creates the fastest results and builds a sustainable competitive advantage that technology cannot easily replicate.</span></p><section id="b1-c2-part-1" class="part"><h3><span data-field="parts.0.heading">The Core Argument</span></h3><p><span data-field="parts.0.body">The central idea is that organizational growth begins with the team. An older truck driver with back problems and declining performance walked off the job, signaling that the company needed new people. The new president realized that old methods would not work for future goals. He replaced key leaders and focused on employee experience. This shift in people strategy led to a sixfold increase in profitability. The lesson is that who you have matters more than what you plan to do.</span></p></section><section id="b1-c2-part-2" class="part"><h3><span data-field="parts.1.heading">Why People First</span></h3><p><span data-field="parts.1.body">Most leaders start with vision or strategy. This is a common mistake. The best equipment cannot help if the team is weak. People are the most complex resource and the biggest expense. Changing the team produces faster results than changing processes. You can boost engagement immediately with better leadership. Hiring one high performer can transform a department. This principle is the foundation for all other business improvements.</span></p></section><section id="b1-c2-part-3" class="part"><h3><span data-field="parts.2.heading">The Talent Assessment</span></h3><p><span data-field="parts.2.body">A simple graph helps leaders evaluate their team. Plot employees on two axes. One axis measures cultural fit. The other measures productivity. High scores in both indicate top performers. High culture but low productivity suggests a need for coaching. High productivity but low culture requires a conversation about values. Low scores in both indicate a potential mismatch, but those scoring near the middle may be coached up. Only those at the extreme bottom left should be moved off the team. This visual tool makes difficult conversations easier and more objective.</span></p></section><section id="b1-c2-part-4" class="part"><h3><span data-field="parts.3.heading">Culture and Hiring</span></h3><p><span data-field="parts.3.body">Skills are easy to teach. Beliefs are hard to change. A candidate must share the company values. A technician who mocked a free snack bar did not fit the culture. He was fired after nine months. Leaders should articulate their core values before hiring. Tell the company story during interviews. Look for genuine enthusiasm. If a candidate shrugs at the mission, they are not the right fit. Culture is the glue that holds the team together.</span></p></section><section id="b1-c2-part-5" class="part"><h3><span data-field="parts.4.heading">Managing Performance</span></h3><p><span data-field="parts.4.body">Not everyone will succeed. Some will underperform. Leaders must identify these individuals early. A tool called Level Up helps with this. It asks leaders to list underperformers. Then it asks who they would save. This forces a decision. Leaders often spend too much time on problems. They should invest in high performers. Coaching can turn average employees into stars. If coaching fails, the person must leave. This protects the team from mediocrity.</span></p></section><section id="b1-c2-part-6" class="part"><h3><span data-field="parts.5.heading">The Draft Exercise</span></h3><p><span data-field="parts.5.body">Another tool is the draft. Leaders build a fantasy team from their current staff. They pick players in rounds. This reveals who is valued. It also shows who is ignored. If a manager is not picked, that is a warning. The exercise is fun but serious. It highlights gaps in the team. It encourages leaders to think about balance and synergy. The results provide clear intelligence about the organization. This helps in planning for the future.</span></p></section><section id="b1-c2-part-7" class="part"><h3><span data-field="parts.6.heading">Avoiding the Peter Principle</span></h3><p><span data-field="parts.6.body">A common pitfall is promoting high performers into roles where they fail. This phenomenon, often called the Peter Principle, suggests that people rise to their level of incompetence. A brilliant technician may struggle as a manager because the skills required are different. Leaders often promote based on tenure or loyalty rather than fit for the new seat. This creates a mismatch where the individual is stuck in a role they cannot perform well. The text advises against promoting solely because someone is an heir apparent or a relative. Instead, leaders should evaluate if the person has the specific abilities for the new position. If they do not, they may need to stay in their original role or be moved to a different seat that matches their strengths. This prevents the stagnation that occurs when talented people are placed in positions where they cannot succeed.</span></p></section><section id="b1-c2-part-8" class="part"><h3><span data-field="parts.7.heading">Right Tools and Long-Term Recruiting</span></h3><p><span data-field="parts.7.body">Simply filling positions with suitable individuals is insufficient. Those persons require proper instruments, instruction, and defined objectives to execute correct actions. Lacking such assets, even skilled managers may falter. Furthermore, recruitment efforts must not pause until a position becomes open. Executives ought to develop a candidate reservoir similar to an athletic mentor. Establish the position through its five primary focuses and nurture connections with prospective applicants well before any proposal extends. This forward-looking method secures a continuous flow of competent personnel.</span></p></section><section id="b1-c2-part-9" class="part"><h3><span data-field="parts.8.heading">The Value of Top Talent</span></h3><p><span data-field="parts.8.body">Top performers bring skills and passion that exceed their salary costs. They inspire colleagues and raise overall team standards. Conversely, weak performers drag down morale and productivity. Even careful hiring carries a fifty percent chance of failure. Leaders should accept this reality, correct mistakes quickly, and focus on attracting exceptional individuals who lift the entire group toward shared goals.</span></p></section><section class="example" id="b1-c2-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A marketing manager is productive but ignores team norms. The leader uses the talent assessment. The manager plots in the bottom right quadrant. The leader schedules a meeting. They discuss the core values. The manager resists. The leader offers coaching. If the manager does not improve in three months, they are let go. This prevents a negative culture from spreading to the rest of the team.</span></p></section>
+        <section class="quiz" id="b1-c2-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b1-c2-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the main reason to start with people?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">People are the greatest resource and biggest expense. Changing them yields the fastest results and builds a sustainable competitive advantage that is hard for competitors to copy.</span></p></div>
+            </details><details class="question" id="b1-c2-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">How does the talent assessment work?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">It plots employees on a graph. One axis is cultural fit. The other is productivity. This visual helps leaders identify who to coach, who to keep, and who to let go.</span></p></div>
+            </details><details class="question" id="b1-c2-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How should leaders handle underperformers?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">Identify them early. Offer coaching and support. If they do not improve, let them go. This protects the team from mediocrity and allows high performers to thrive.</span></p></div>
+            </details></section></article><article id="b1-c3" tabindex="-1" class="volume-1">
+      <header class="chapter-head">
+        <div class="overline"><span>Peak Performance &nbsp;/&nbsp; Chapter 3</span><span class="time">4 min read</span></div>
+        <h2><span data-field="title">Purpose as the North Star of Business Strategy</span></h2>
+      </header><p class="lead"><span data-field="lead">The author argues purpose defines identity and guides operations. It is claimed to inspire staff and differentiate brands. Embedding this reason can create alignment. Teams may navigate challenges better. This can build a resilient culture. Competitors may struggle to replicate this through price or features alone.</span></p><section id="b1-c3-part-1" class="part"><h3><span data-field="parts.0.heading">Defining Purpose and Pinnacle Goals</span></h3><p><span data-field="parts.0.body">Purpose is the timeless reason a business exists, while a pinnacle goal is a bold, multi-year target. Purpose provides permanent direction and meaning, acting as a compass. A pinnacle goal is a specific, ambitious objective, often spanning five to seven years, that rallies the team. It serves as a concrete destination that helps fulfill the larger purpose. This distinction is intended to help daily actions align with long-term identity, creating a clear path for growth and strategic focus.</span></p></section><section id="b1-c3-part-2" class="part"><h3><span data-field="parts.1.heading">Purpose as a Strategic Filter</span></h3><p><span data-field="parts.1.body">Purpose is not merely abstract; it is a practical tool for strategy. It helps leaders decide where to go and how to get there. For instance, a company might bring outsourced functions in-house to better control the customer experience, aligning with a purpose of creating loyal fans. This decision impacts hiring, budget, and daily operations. Purpose acts as a filter for decision-making, intended to support the core mission. The author argues that this can differentiate the business from competitors who may only focus on profit, providing a clear strategic direction.</span></p></section><section id="b1-c3-part-3" class="part"><h3><span data-field="parts.2.heading">Inspiring Talent Through Meaning</span></h3><p><span data-field="parts.2.body">The author claims purpose attracts talent by offering meaning. Employees seek work aligning with values. A strong purpose can inspire engagement and loyalty. It helps leaders hire believers. This can create a culture of shared belief. Such inspiration may aid differentiation. It can encourage employees to exceed expectations. This may foster unique brand identity and commitment.</span></p></section><section id="b1-c3-part-4" class="part"><h3><span data-field="parts.3.heading">Embedding Purpose in Culture</span></h3><p><span data-field="parts.3.body">The author advises embedding purpose into culture and practices. This includes hiring, training, and reviews. Leaders must communicate and model it consistently. Purpose can guide decision-making at all levels. Integration can create alignment and autonomy. It may transform purpose from a poster into a living force. This can drive behavior and improve experiences. It may sustain long-term success.</span></p></section><section id="b1-c3-part-5" class="part"><h3><span data-field="parts.4.heading">Crafting an Authentic Purpose Statement</span></h3><p><span data-field="parts.4.body">A strong purpose statement must be inspiring, lasting, expansive, focusing, and authentic. Inspiring means motivating the team. Lasting means timeless. Expansive means thinking big. Focusing means saying no to misfits. Authentic means true to who you are. These balance by setting broad vision and specific boundaries. It should be simple and memorable. Leaders should involve outside perspectives. The statement should pass a test where most team members feel energized and proud. A purpose should never be about money or revenue targets, since those do not inspire the whole team. Purpose is a continuous commitment woven into every layer of the organization.</span></p><div class="return-prep"><a href="#pick2">← Back to 02 · A customer story</a> &nbsp; <a href="#notes">Add notes</a></div></section><section class="example" id="b1-c3-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">Consider a small bakery with the purpose of nourishing its community. A manager suggests using cheaper flour to boost margins. Using purpose as a filter, the team rejects this, recognizing that quality ingredients are essential to truly nourishing the community. Instead, they invest in local, high-quality ingredients. This decision aligns with their purpose and likely strengthens their brand. It may inspire employees who take pride in their work. The manager learns that purpose guides strategic choices, potentially supporting long-term loyalty over short-term savings.</span></p></section>
+        <section class="quiz" id="b1-c3-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b1-c3-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the primary difference between a company&#x27;s purpose and its pinnacle goal?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">Purpose is the permanent, authentic reason for existence, while a pinnacle goal is a bold, multi-year target that helps fulfill that larger vision. Purpose provides direction and meaning, while the pinnacle goal provides a rallying focus for the team.</span></p></div>
+            </details><details class="question" id="b1-c3-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">How does purpose function as a strategic tool in decision-making?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">Purpose acts as a compass, guiding leaders in setting direction and strategy. It helps decide where to go and how to get there, influencing hiring, budget, and daily operations to support alignment with the core mission. The author argues that this can differentiate the business from competitors.</span></p></div>
+            </details><details class="question" id="b1-c3-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How does the author suggest purpose helps attract and retain top talent?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">The author claims purpose offers meaning beyond compensation. It aligns with employee personal values. It can inspire engagement and loyalty. It helps leaders hire mission believers. This can create a culture of shared belief. Such inspiration may aid differentiation. It can encourage employees to exceed expectations. This may foster unique brand identity and commitment.</span></p></div>
+            </details></section></article><article id="b1-c4" tabindex="-1" class="volume-1">
+      <header class="chapter-head">
+        <div class="overline"><span>Peak Performance &nbsp;/&nbsp; Chapter 4</span><span class="time">4 min read</span></div>
+        <h2><span data-field="title">How documented processes create scalable business value</span></h2>
+      </header><p class="lead"><span data-field="lead">Playbooks are concise checklists that standardize repeatable tasks. They reduce reliance on individual memory, improve consistency, and free leaders to focus on strategy rather than daily firefighting.</span></p><section id="b1-c4-part-1" class="part"><h3><span data-field="parts.0.heading">Defining the core concept</span></h3><p><span data-field="parts.0.body">A playbook is a collection of simple checklists for key business processes. It sits between people and profit, acting as a fulcrum. Unlike detailed manuals, these documents provide a skeletal view of essential steps. This structure allows teams to execute consistently without being overwhelmed by excessive detail or rigid rules that stifle natural interaction.</span></p></section><section id="b1-c4-part-2" class="part"><h3><span data-field="parts.1.heading">The cost of missing systems</span></h3><p><span data-field="parts.1.body">Without documented processes, businesses rely on tribal knowledge held by specific individuals. This creates uneven customer experiences and constant operational fires. Leaders become trapped in minutiae, leaving no time for strategic growth. High quality staff may underperform when forced to navigate ad hoc, inconsistent workflows that change depending on who is currently in charge.</span></p></section><section id="b1-c4-part-3" class="part"><h3><span data-field="parts.2.heading">Distinguishing playbooks from manuals</span></h3><p><span data-field="parts.2.body">Rigid protocols and exhaustive documentation frequently overwhelm operators, creating decision fatigue instead of clear direction. Conversely, broad guidelines lack the specificity needed to drive consistent execution. A well constructed operational guide occupies the optimal middle territory by presenting six to ten distinct actions. This approach delivers sufficient framework for uniformity while preserving adequate flexibility for practitioners to apply contextual judgment and adapt to unique situations effectively.</span></p></section><section id="b1-c4-part-4" class="part"><h3><span data-field="parts.3.heading">Creating effective checklists</span></h3><p><span data-field="parts.3.body">Building a playbook involves analyzing existing processes to find the optimal version. Teams can use post it notes to map out steps, then refine the list until it is concise. The goal is to capture the essence of the task without unnecessary complexity. If a process cannot be simplified, it likely needs redesign. This exercise forces a critical look at efficiency and waste.</span></p></section><section id="b1-c4-part-5" class="part"><h3><span data-field="parts.4.heading">Integrating tools and autonomy</span></h3><p><span data-field="parts.4.body">Digital platforms help keep playbooks accessible and up to date. They prevent documentation from gathering dust in storage. Crucially, these tools support autonomy by handling the predictable parts of work. This frees employees to focus on exceptional human interactions. The system supports the person, rather than replacing them, ensuring that service remains personal and responsive.</span></p></section><section id="b1-c4-part-6" class="part"><h3><span data-field="parts.5.heading">Measuring the tangible benefits</span></h3><p><span data-field="parts.5.body">Consistent processes lead to better retention and higher customer satisfaction. When expectations are clear, management becomes easier and less stressful. Employees feel more confident and supported, which reduces turnover. The business becomes less dependent on any single individual, increasing its overall value. This stability allows the company to scale and grow without losing its core identity.</span></p></section><section id="b1-c4-part-7" class="part"><h3><span data-field="parts.6.heading">The Commitment Trap</span></h3><p><span data-field="parts.6.body">Many organizations start documentation projects but never finish them, leaving guides stored on digital drives rather than integrated into daily workflows. The source emphasizes that without full leadership commitment to owning, maintaining, and training on these documents, the effort is wasted. True value emerges only when the entire team actively uses and updates the guides, ensuring they remain living documents rather than static archives that gather dust.</span></p></section><section class="example" id="b1-c4-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A dental practice seeks to optimize patient onboarding. Personnel catalog ten separate duties, including confirming coverage and detailing billing obligations. During the trial period, employees observe that numerous individuals overlook mandatory authorization documents. The entity mandates a verification step for completed signatures prior to concluding visits. This targeted adjustment lowers clerical mistakes and maintains regulatory alignment, illustrating how direct monitoring drives continuous process improvements.</span></p></section>
+        <section class="quiz" id="b1-c4-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b1-c4-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the primary difference between a playbook and a standard operating procedure?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">Playbooks are concise checklists for essential steps, while standard operating procedures are detailed, granular manuals that can overwhelm users with excessive information and rigid rules.</span></p></div>
+            </details><details class="question" id="b1-c4-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">Why do businesses without playbooks often struggle with growth?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">Leaders spend too much time managing daily fires and fixing process gaps. This leaves no time for strategic planning or innovation, causing the company to remain stuck in operational maintenance mode.</span></p></div>
+            </details><details class="question" id="b1-c4-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How do playbooks support employee autonomy rather than restricting it?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">They handle the predictable, repetitive tasks, freeing employees to focus on exceptional human interactions. This allows staff to use their judgment and creativity in areas that require personal connection and adaptation.</span></p></div>
+            </details></section></article><article id="b1-c5" tabindex="-1" class="volume-1">
+      <header class="chapter-head">
+        <div class="overline"><span>Peak Performance &nbsp;/&nbsp; Chapter 5</span><span class="time">5 min read</span></div>
+        <h2><span data-field="title">How leaders drive team performance</span></h2>
+      </header><p class="lead"><span data-field="lead">Leaders must coach teams to high performance by assessing current levels, setting clear goals, and maintaining rigorous practice. This approach moves organizations beyond basic survival toward sustained excellence and profit.</span></p><section id="b1-c5-part-1" class="part"><h3><span data-field="parts.0.heading">The necessity of active leadership</span></h3><p><span data-field="parts.0.body">Businesses cannot rest on past success. Market shifts and new competitors erode value quickly if performance stagnates. Leaders must fight natural inertia by pushing sales up and costs down. This effort creates the margin needed for profit and culture. Passive management fails because daily operations naturally drift toward lower standards. Active engagement is required to maintain relevance and financial health in a changing economy.</span></p></section><section id="b1-c5-part-2" class="part"><h3><span data-field="parts.1.heading">Leaders set the performance ceiling</span></h3><p><span data-field="parts.1.body">Teams perform at the level their leaders design. If executives rate themselves low on culture or productivity, they cap the entire organization. This dynamic prevents higher achievement regardless of individual talent. Leaders must improve their own scores first. By raising their own standards, they lift the team to higher peaks. Self assessment is the starting point for any meaningful performance improvement strategy.</span></p></section><section id="b1-c5-part-3" class="part"><h3><span data-field="parts.2.heading">Assessing current organizational health</span></h3><p><span data-field="parts.2.body">Measuring performance requires clear benchmarks. A baseline assessment provides a snapshot of organizational health across key principles. It reveals where the company excels and where it lags. This data helps leaders identify specific gaps. Without knowing the starting point, progress cannot be tracked. Clear metrics allow for targeted interventions and realistic goal setting for the entire team.</span></p></section><section id="b1-c5-part-4" class="part"><h3><span data-field="parts.3.heading">Confronting brutal facts directly</span></h3><p><span data-field="parts.3.body">Leaders must face uncomfortable truths about their business. This involves identifying specific problems that hinder growth. Facts, not opinions, should guide this analysis. For example, understaffing is an opinion, but handling more product with fewer workers is a fact. Sorting these issues into clusters helps prioritize actions. This clarity energizes teams and creates a concrete plan for addressing persistent problems.</span></p><div class="return-prep"><a href="#pick1">← Back to 01 · A recurring obstacle</a> &nbsp; <a href="#notes">Add notes</a></div></section><section id="b1-c5-part-5" class="part"><h3><span data-field="parts.4.heading">Coaching individuals to higher levels</span></h3><p><span data-field="parts.4.body">Coaching differs from managing by focusing on development. Leaders should help team members understand their numbers and set mutual agreements for improvement. These agreements are collaborative, not top down. They allow time for gradual progress. Regular one on one sessions should focus on dialogue rather than judgment. This approach builds ownership and helps individuals reach their full potential.</span></p></section><section id="b1-c5-part-6" class="part"><h3><span data-field="parts.5.heading">Tracking weekly wins and goals</span></h3><p><span data-field="parts.5.body">Clear and precise indicators enable groups to monitor advancement effectively. A regular dashboard displays if essential tasks were finished, which encourages engagement by highlighting manageable behaviors. Objectives need to be challenging yet realistic, requiring constant assessment to avoid deviation. These goals should follow FAST criteria: frequently reviewed, ambitious, specific, and transparent. Openness regarding these targets promotes unity within the group and minimizes competing demands, ensuring everyone works toward the same outcome without confusion or misalignment in their daily efforts.</span></p></section><section id="b1-c5-part-7" class="part"><h3><span data-field="parts.6.heading">The role of deliberate practice</span></h3><p><span data-field="parts.6.body">High performance requires structured rehearsal, a concept often missing in business contexts where experienced staff assume their skills are sufficient. Unlike athletes who train daily, many professionals skip practice, leading to poor execution during critical moments. Leaders should implement regular sessions for role playing, dry runs, or reviewing recorded interactions. This approach helps teams prepare for difficult scenarios, such as economic downturns or complex client negotiations. By simulating pressure, organizations build resilience and improve response quality. This method fosters a culture of proactive preparation rather than reactive scrambling. It allows teams to refine their techniques and identify weaknesses before they impact real operations. Such disciplined rehearsal supports consistent excellence and reduces the risk of failure under stress. It transforms potential into reliable capability through repeated, focused effort.</span></p></section><section id="b1-c5-part-8" class="part"><h3><span data-field="parts.7.heading">Structured meetings as the performance stage</span></h3><p><span data-field="parts.7.body">Meetings serve as the stage for business performance and should be treated with high importance rather than as a chore. Effective meetings require clear agendas, context, and purpose to engage team members. Leaders should cultivate healthy conflict and constructive debate, as ignoring differences hinders progress. Three standard formats support this: a daily stand-up for quick alignment, a weekly tactical meeting for priorities and execution, and a monthly financial meeting to review health and progress on key goals. Using these structures helps maintain focus and accountability.</span></p></section><section class="example" id="b1-c5-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A sales team aims to increase new client intake. They set a weekly goal of ten qualified calls. One week, they only make six. The leader reviews the call logs and finds that the script is too long. They adjust the script to be shorter and practice it in a role play session. The next week, the team makes twelve calls. This feedback loop allows for quick correction and sustained improvement.</span></p></section>
+        <section class="quiz" id="b1-c5-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b1-c5-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the law of the lid?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">It states that a team performs at the level of its leaders. Leaders must improve their own performance to raise the ceiling for the entire organization.</span></p></div>
+            </details><details class="question" id="b1-c5-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">Why are brutal facts important?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">They provide a clear, factual basis for problem solving. By identifying specific issues rather than opinions, leaders can create targeted strategies to address performance gaps and improve outcomes.</span></p></div>
+            </details><details class="question" id="b1-c5-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How does coaching differ from managing?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">Coaching focuses on development and mutual agreements. It involves dialogue and helps individuals improve their skills. Managing often involves supervision and top down directives without the same level of personal growth focus.</span></p></div>
+            </details></section></article><article id="b1-c6" tabindex="-1" class="volume-1">
+      <header class="chapter-head">
+        <div class="overline"><span>Peak Performance &nbsp;/&nbsp; Chapter 6</span><span class="time">5 min read</span></div>
+        <h2><span data-field="title">How does profit emerge from organizational health rather than direct pursuit?</span></h2>
+      </header><p class="lead"><span data-field="lead">Profit is the output of a healthy system built on people, purpose, playbooks, and performance. It serves as vital feedback, not the primary goal. Focus on these fundamentals to create sustainable value and market success.</span></p><section id="b1-c6-part-1" class="part"><h3><span data-field="parts.0.heading">Profit as a Result of Culture</span></h3><p><span data-field="parts.0.body">Gardner Builders grew from a small office to a major firm by prioritizing employee experience over immediate financial gain. Leaders treated the company as a hospitality business, focusing on how people feel. This approach created a respectful environment where staff felt valued. The result was a strong reputation and significant growth. Profit followed naturally because the team delivered exceptional service. This shows that culture drives performance, which in turn generates revenue. The central idea is that profit is a reward for doing the right things, not the sole objective of the work itself.</span></p></section><section id="b1-c6-part-2" class="part"><h3><span data-field="parts.1.heading">The Paradox of Profit Focus</span></h3><p><span data-field="parts.1.body">Making profit the starting point often leads to lower earnings. When companies focus solely on the bottom line, they may cut essential investments in training, tools, or staff development. This creates a short-sighted business that struggles with quality and retention. The author argues that profit is like the finishing touches on a building. You must build the structure first. If you obsess over the paint before the walls are up, the house fails. Profit is an output, not an input. It is the final layer that appears when the core elements of the business are strong and well-maintained.</span></p></section><section id="b1-c6-part-3" class="part"><h3><span data-field="parts.2.heading">Profit as Market Feedback</span></h3><p><span data-field="parts.2.body">Profit acts as a signal from the marketplace about the value of your products. It tells you if your pricing, efficiency, or customer fit is correct. If margins drop, it indicates a need to reassess your strategy. It is not a goal to be chased but a metric to be monitored. Leaders should use profit data to identify inefficiencies or misaligned resources. It serves as a diagnostic tool. By tracking these numbers, you can see where the business is healthy and where it is struggling. This feedback loop allows for continuous improvement and better decision-making in the long run.</span></p></section><section id="b1-c6-part-4" class="part"><h3><span data-field="parts.3.heading">Vital Signs and Key Metrics</span></h3><p><span data-field="parts.3.body">Businesses need a few key metrics to track health, similar to vital signs in medicine. Tracking too many numbers creates confusion and hides the real issues. Leaders should identify the one ratio that drives their specific business, often called profit per X. This could be profit per employee, per ton of steel, or per board foot. Focusing on this single metric helps clarify priorities. It allows teams to see the direct impact of their actions on the bottom line. This clarity reduces anxiety and helps leaders make informed decisions about where to invest time and resources for the greatest return.</span></p></section><section id="b1-c6-part-5" class="part"><h3><span data-field="parts.4.heading">Strategic Vision and Execution</span></h3><p><span data-field="parts.4.body">Organizational advancement relies on a strategic roadmap that acts as a directional guide. This two page document integrates the central mission, distant goals, and short term targets. Leaders use it to anticipate market changes instead of concentrating only on daily operations. This perspective helps manage both threats and opportunities. Keeping this plan visible keeps staff aligned with key priorities. It also offers a basis for declining work that violates company principles or budget limits. This focused approach channels effort toward lasting growth and stakeholder benefit.</span></p></section><section id="b1-c6-part-6" class="part"><h3><span data-field="parts.5.heading">Incremental Improvements and Discipline</span></h3><p><span data-field="parts.5.body">Small, consistent changes add up to significant financial gains. The impact of one tool asks every person in every department to commit to one small daily improvement. When these minor adjustments happen across the whole organization, they create substantial economic value. The Profit First method also changes how you handle money by setting profit aside from sales before paying expenses. This approach reverses the usual formula and secures a reserve for long term stability. It promotes budget discipline that helps control spending. Using either method requires a shift in thinking that values long term organizational health over short term convenience.</span></p></section><section id="b1-c6-part-7" class="part"><h3><span data-field="parts.6.heading">Sharing Numbers and Exit Value</span></h3><p><span data-field="parts.6.body">Leaders should share financial numbers with the team so everyone sees the scoreboard and understands which levers to pull for improvement. Additionally, profit drives enterprise value at exit. Without sufficient profit, the business value may be limited to assets, making a smooth transition or sale difficult.</span></p></section><section class="example" id="b1-c6-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A small consulting firm tracks profit per employee. They find it is low due to excessive administrative time. They implement a new playbook for client onboarding. This saves two hours per week per consultant. Over a year, this frees up about 100 hours for billable work per consultant. The firm sees a five percent increase in profit per employee. The obstacle was resistance to new software. They addressed it by training the team first. This adjustment improved efficiency and morale.</span></p></section>
+        <section class="quiz" id="b1-c6-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b1-c6-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the central irony of business regarding profit?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">If profit is the primary purpose, it is less likely to be achieved. Focus on people and purpose first, and profit follows as a natural result of a healthy organization.</span></p></div>
+            </details><details class="question" id="b1-c6-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">How does profit function as a vital sign?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">It provides feedback from the marketplace about the value of your products. It helps identify inefficiencies and areas for improvement, acting as a diagnostic tool for organizational health.</span></p></div>
+            </details><details class="question" id="b1-c6-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How can a company apply the impact of one tool?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">Ask each team member to identify one small daily improvement. For example, a marketer might generate one extra lead per week. These small gains accumulate across the organization to boost overall profitability.</span></p></div>
+            </details></section></article><article id="b2-c1" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 1</span><span class="time">3 min read</span></div>
+        <h2><span data-field="title">Why adopt a shared business framework?</span></h2>
+      </header><p class="lead"><span data-field="lead">The central idea is that organizations need a common operating system to reduce chaos. This framework provides a shared language and clear goals. It helps teams align their efforts. It moves companies from reactive guessing to structured progress. It aims to improve communication and reduce stress for all members.</span></p><section id="b2-c1-part-1" class="part"><h3><span data-field="parts.0.heading">The problem of misalignment</span></h3><p><span data-field="parts.0.body">Companies often suffer from disconnected teams and missed deadlines. Employees may feel frustrated and blame others. Customers experience slow responses and contradictory information. This lack of coordination creates a chaotic environment. The goal is to replace this confusion with a clear, shared direction that everyone understands and supports.</span></p></section><section id="b2-c1-part-2" class="part"><h3><span data-field="parts.1.heading">The value of shared language</span></h3><p><span data-field="parts.1.body">A unified terminology framework serves as the primary anchor for the organization. It compels all personnel to interpret critical terms identically. This practice minimizes confusion and elevates operational efficiency. It enables cross-departmental cooperation with improved precision. Through consistent definitions, businesses monitor advancement with enhanced clarity. This common linguistic base assists in coordinating individual tasks with wider strategic objectives and corporate trajectory.</span></p></section><section id="b2-c1-part-3" class="part"><h3><span data-field="parts.2.heading">Expected structural benefits</span></h3><p><span data-field="parts.2.body">Adopting this approach introduces specific tools like annual plans and quarterly objectives. It includes scoreboards to track weekly wins. Regular meetings keep teams connected. Documented processes, or playbooks, simplify complex tasks. Core values are reviewed regularly. These elements create a stable structure that supports growth and helps individuals understand their role in the larger success.</span></p></section><section class="example" id="b2-c1-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">Consider a sales team struggling with inconsistent reporting. They adopt a shared definition for a qualified lead. The team tracks this metric weekly on a scoreboard. Initially, data entry is slow and inconsistent. A manager notices the delay and holds a brief meeting to clarify the criteria. The team adjusts their input process to be faster. Within a month, reporting time drops by half. This demonstrates how a clear standard improves operational speed and accuracy.</span></p></section>
+        <section class="quiz" id="b2-c1-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c1-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the primary purpose of a shared business language?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">It reduces misunderstandings and aligns team actions with company goals. It creates a common framework for communication. This helps everyone understand their role in the larger organizational structure and improves overall operational efficiency.</span></p></div>
+            </details><details class="question" id="b2-c1-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">What elements form the structural framework for organizational alignment and accountability?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">The framework consists of a clear vision, a primary goal, an annual plan, quarterly objectives known as Rocks, a scoreboard for tracking weekly success, a consistent meeting cadence, simplified playbooks, regularly reviewed core values, and opportunities for employee contribution.</span></p></div>
+            </details><details class="question" id="b2-c1-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How can a team apply a shared language to improve communication?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">Personnel need to articulate fundamental ideas precisely and apply them uniformly across all exchanges. This eliminates vagueness and compels all members to decode information identically. It assists groups in concentrating on shared aims and cuts down hours lost to resolving misinterpretations. Consistent implementation fosters a more fluid workflow and aids in matching labor with total project requirements and anticipated outcomes.</span></p></div>
+            </details></section></article><article id="b2-c2" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 2</span><span class="time">2 min read</span></div>
+        <h2><span data-field="title">How do companies actually function day to day?</span></h2>
+      </header><p class="lead"><span data-field="lead">Every organization runs on an underlying set of routines and rules. This hidden framework dictates how work flows, decisions happen, and problems get solved. Understanding this invisible engine helps leaders identify gaps and improve overall performance without needing a formal name.</span></p><section id="b2-c2-part-1" class="part"><h3><span data-field="parts.0.heading">The Invisible Engine</span></h3><p><span data-field="parts.0.body">Businesses operate through a collection of daily habits and structural choices. This includes how teams communicate, set goals, and manage resources. Even without a written manual, these patterns create a functional reality. Recognizing this hidden structure allows leaders to see where friction occurs and where efficiency might be improved.</span></p></section><section id="b2-c2-part-2" class="part"><h3><span data-field="parts.1.heading">Order Versus Chaos</span></h3><p><span data-field="parts.1.body">Consider two climbing teams. One group argues over routes and lacks clear roles, causing them to fail. The other group moves in sync with defined responsibilities, reaching the summit successfully. The difference lies in their internal coordination. A well organized group relies on shared understanding and predictable processes to navigate complex challenges effectively.</span></p></section><section id="b2-c2-part-3" class="part"><h3><span data-field="parts.2.heading">The Cost of Ambiguity</span></h3><p><span data-field="parts.2.body">When priorities shift constantly and responsibilities remain unclear, stress increases across all levels. Employees struggle to know what is expected of them, leading to conflict and wasted energy. This lack of structure prevents sustainable growth. A stable framework provides the clarity needed to move forward without constant disruption or internal friction.</span></p></section><section class="example" id="b2-c2-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A small bakery faced order failures because staff guessed production volumes. Management introduced a daily system to monitor ingredient inventory and customer demand. Initial use showed workers often skipped logging real time data, creating confusion. To fix this, leaders added a ten minute morning check to verify recorded figures. This change ensured every employee started their shift with consistent information, reducing errors and improving service consistency.</span></p></section>
+        <section class="quiz" id="b2-c2-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c2-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What defines a business operating system?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">It is the structured way a company handles all its activities, from planning to execution, whether or not it has a formal name or written documentation.</span></p></div>
+            </details><details class="question" id="b2-c2-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">Why does ambiguity hurt performance?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">Unclear roles and shifting priorities create stress and confusion. This leads to internal conflict and prevents the organization from growing because energy is spent on managing chaos rather than producing value.</span></p></div>
+            </details><details class="question" id="b2-c2-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How can a team apply this concept?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">A team can audit its current routines to identify gaps. By defining clear roles and creating a simple checklist for daily tasks, they can reduce confusion and improve coordination without needing complex software.</span></p></div>
+            </details></section></article><article id="b2-c3" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 3</span><span class="time">3 min read</span></div>
+        <h2><span data-field="title">How does the Pinnacle model adapt to specific business needs?</span></h2>
+      </header><p class="lead"><span data-field="lead">The system uses five principles to guide growth. It rejects rigid rules in favor of flexible tools. A coach helps teams apply these methods based on current reality rather than a fixed sequence.</span></p><section id="b2-c3-part-1" class="part"><h3><span data-field="parts.0.heading">Core Principles and Flexibility</span></h3><p><span data-field="parts.0.body">The framework rests on five pillars: People, Purpose, Playbooks, Perform, and Profit. Each element addresses a distinct operational need. The design prioritizes adaptability over static procedures. This allows organizations to update their methods as conditions change. The goal is to create a living system that evolves with the company rather than forcing a rigid structure that may become obsolete quickly.</span></p></section><section id="b2-c3-part-2" class="part"><h3><span data-field="parts.1.heading">The Role of the Guide</span></h3><p><span data-field="parts.1.body">The Guide functions as a supportive mentor instead of issuing rigid directives. They evaluate the existing operational landscape before suggesting specific interventions. This method prevents the error of forcing standardized fixes onto distinct organizational challenges. The Guide supplies instruments such as responsibility frameworks and tactical planning techniques. They push executives to sustain concentration and verify that the selected direction matches the particular objectives and abilities of the group.</span></p></section><section id="b2-c3-part-3" class="part"><h3><span data-field="parts.2.heading">The Proven Path Structure</span></h3><p><span data-field="parts.2.body">Base Camp marks the starting phase, where primary goals are defined prior to the team advancing toward Quarterly and Annual Summits. These periodic reviews maintain focus and responsibility. The framework offers a distinct path from origin to target. Consistent tracking of advancement is maintained. This cadence reduces deviation and keeps the leadership cohort aligned with its long-term vision.</span></p></section><section class="example" id="b2-c3-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">Consider a small retail firm struggling with inventory waste. The team starts at Base Camp by defining a goal to reduce waste by ten percent in six months. They select a Playbook tool for inventory tracking. An obstacle arises when staff resist the new logging process. The Guide observes this friction and adjusts the training method to include hands on practice. This specific feedback loop allows the team to refine their approach. The result is a more sustainable adoption of the new system, demonstrating how the model adapts to real world resistance rather than ignoring it.</span></p></section>
+        <section class="quiz" id="b2-c3-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c3-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What are the five principles of the Pinnacle model?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">People, Purpose, Playbooks, Perform, and Profit. These form the core structure for business operations and growth.</span></p></div>
+            </details><details class="question" id="b2-c3-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">How does the Guide differ from a standard consultant?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">The Guide acts as a coach who adapts tools to the specific business context. They do not impose a fixed sequence of actions.</span></p></div>
+            </details><details class="question" id="b2-c3-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">What is the function of Quarterly Summits?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">They serve as regular checkpoints to maintain focus and accountability. They help track progress from Base Camp to the final goal.</span></p></div>
+            </details></section></article><article id="b2-c4" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 4</span><span class="time">5 min read</span></div>
+        <h2><span data-field="title">How do people shape business success</span></h2>
+      </header><p class="lead"><span data-field="lead">The chapter argues that organizational performance depends on aligning individuals with clear values and roles. It proposes that structured assessment and feedback improve team dynamics and reduce conflict, though results vary by context.</span></p><section id="b2-c4-part-1" class="part"><h3><span data-field="parts.0.heading">The foundation of organizational fit</span></h3><p><span data-field="parts.0.body">The central idea is that business success starts with placing the right people in the right roles. The author suggests that misalignment causes internal friction and poor results. When individuals share a common vision and behave according to clear expectations, energy flows toward shared goals. This alignment is presented as a prerequisite for productivity and morale, rather than a result of them.</span></p></section><section id="b2-c4-part-2" class="part"><h3><span data-field="parts.1.heading">Defining behavioral expectations clearly</span></h3><p><span data-field="parts.1.body">Core values should describe specific behaviors rather than abstract virtues. Vague terms like honesty are difficult to measure and enforce. Instead, values should prompt immediate recognition of expected actions. The text argues that when these standards are clear, hiring and retention decisions become more consistent. This clarity helps distinguish between individuals who naturally fit the culture and those who do not.</span></p></section><section id="b2-c4-part-3" class="part"><h3><span data-field="parts.2.heading">Evaluating performance and culture</span></h3><p><span data-field="parts.2.body">A talent assessment tool plots employees on two axes: cultural fit and productivity. This creates four categories of workers. High performers in both areas are valued stars. Those with high culture but lower output are seen as potential developers. Those with high output but low culture are viewed as disruptive. Those low in both are candidates for removal. This framework aims to make personnel decisions more objective.</span></p></section><section id="b2-c4-part-4" class="part"><h3><span data-field="parts.3.heading">Building trust through vulnerability</span></h3><p><span data-field="parts.3.body">Team health relies on vulnerability based trust. This means members can admit mistakes or ask for help without fear of ridicule. The author claims this reduces infighting and speeds up decision making. An example is given where a cosmetics company improved collaboration between sales and engineering. This suggests that psychological safety can unlock stalled progress and improve overall organizational output.</span></p></section><section id="b2-c4-part-5" class="part"><h3><span data-field="parts.4.heading">Clarifying functional ownership</span></h3><p><span data-field="parts.4.body">Roles must be clearly defined to prevent ambiguity. The text divides company functions into three buckets: getting work, doing work, and getting paid. Each person should have a primary responsibility within one of these areas. This structure helps identify gaps in accountability. When everyone knows their specific seat, communication improves and blame is reduced. This clarity supports efficient workflow and better team coordination. To operationalize this, the guide introduces the Results Accountability Chart, a visual map that assigns exactly one person as ultimately accountable for each function. It recommends defining three to five specific responsibilities for each role, measured using numbers and Rocks. An accompanying worksheet adds Key Performance Indicators and success criteria to these functions, ensuring that performance is tracked against clear standards rather than vague expectations.</span></p><div class="return-prep"><a href="#pick3">← Back to 03 · A handoff between roles</a> &nbsp; <a href="#notes">Add notes</a></div></section><section id="b2-c4-part-6" class="part"><h3><span data-field="parts.5.heading">Using structured feedback cycles</span></h3><p><span data-field="parts.5.body">Mentor meetings replace annual reviews with quarterly conversations. These meetings focus on what is working, what is not, and how to improve. Feedback flows in both directions, allowing managers and employees to address issues promptly. The process is designed to be a two way dialogue rather than a top down evaluation. This regular check in helps maintain alignment and supports continuous improvement in performance. These sessions are explicitly not pay reviews; compensation discussions should be handled separately. Both parties are expected to prepare using provided question lists, and the conversation should be weighted so that the employee speaks about eighty percent of the time, ensuring their perspective drives the dialogue.</span></p></section><section id="b2-c4-part-7" class="part"><h3><span data-field="parts.6.heading">The perception of evaluation</span></h3><p><span data-field="parts.6.body">A critical nuance often missed is that any assessment reflects individual perception rather than objective reality. The text emphasizes that when receiving feedback, one should not take it personally but instead investigate why that specific perception exists. This mindset shift transforms criticism into a diagnostic tool for understanding behavioral gaps. By asking why a manager or colleague holds a particular view, employees can identify actionable steps to change their impact on the team. This approach prevents defensive reactions and promotes a culture of continuous self-improvement, ensuring that feedback drives tangible behavioral adjustments rather than merely triggering emotional responses.</span></p></section><section id="b2-c4-part-8" class="part"><h3><span data-field="parts.7.heading">Communication Assessment (Appendix A)</span></h3><p><span data-field="parts.7.body">Appendix A presents a twenty-item survey asking employees to rate their agreement with statements about how well Pinnacle is communicated, covering topics such as core values, mentor meetings, responsibilities, the Talent Assessment Chart, team health, the Flywheel, the Strategic Vision and Execution Plan, work processes, Playbooks, Rocks, meetings, and profit. The instrument uses a scale ranging from Strongly Disagree to Strongly Agree and invites respondents to identify five areas where communication could improve. This self-reporting tool is part of the materials associated with the Ascend chapter and serves as a baseline for evaluating internal communication effectiveness.</span></p></section><section class="example" id="b2-c4-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">Imagine a sales team where two managers both claim ownership of client retention. This ambiguity causes missed follow ups. To apply the role clarity concept, the company assigns one manager to handle new business and the other to manage existing accounts. They define three specific responsibilities for each. After one month, they review their metrics. If retention drops, they adjust the handoff process. This specific adjustment clarifies who is responsible for each step, reducing confusion and improving service delivery.</span></p></section>
+        <section class="quiz" id="b2-c4-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c4-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What distinguishes a Crank from a Camper in the talent assessment</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">A Crank has high productivity but low cultural fit, while a Camper has high cultural fit but lower productivity. The Crank is seen as disruptive to team cohesion despite individual output.</span></p></div>
+            </details><details class="question" id="b2-c4-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">Why does the author argue that vague values are ineffective</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">Abstract principles such as integrity often fail to deliver precise operational guidance because they remain difficult to quantify objectively. Without concrete behavioral indicators, organizations struggle to implement consistent recruitment processes, maintain employee retention strategies, and execute fair performance evaluations, resulting in ambiguous standards that hinder effective workforce management and alignment across teams.</span></p></div>
+            </details><details class="question" id="b2-c4-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How does the Get Work, Do Work, Get Paid framework help teams</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">It clarifies functional ownership by assigning each person a primary role in one of these three areas. This reduces ambiguity, improves communication, and helps identify gaps in accountability within the organization.</span></p></div>
+            </details></section></article><article id="b2-c5" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 5</span><span class="time">4 min read</span></div>
+        <h2><span data-field="title">How does a company connect daily work to long term vision?</span></h2>
+      </header><p class="lead"><span data-field="lead">The chapter argues that clear purpose and structured planning align teams. It proposes a two page plan to break big goals into small steps. This reduces confusion and improves focus.</span></p><section id="b2-c5-part-1" class="part"><h3><span data-field="parts.0.heading">The Core Problem of Misalignment</span></h3><p><span data-field="parts.0.body">Many employees feel disconnected from their work because they do not understand the company reason for existing. This lack of clarity leads to wasted effort and conflicting instructions from different managers. The author suggests that a shared purpose creates pride and direction. It helps everyone see how their specific tasks contribute to the larger organizational goals and strategy.</span></p></section><section id="b2-c5-part-2" class="part"><h3><span data-field="parts.1.heading">The Two Page Strategic Plan</span></h3><p><span data-field="parts.1.body">A proposed approach requires drafting a brief written statement outlining the organizational direction. The format divides primary purpose, long-term goals, and annual priorities into separate parts. This arrangement maintains strategic focus and supports wide understanding across staff levels. Lowering structural complexity reduces mental overload and helps leaders and employees align on the business path and the reasoning behind that chosen course. This framework is the Strategic Vision and Execution Plan, a two-page document detailing Purpose, Pinnacle, Core Business, Values, Milestones, Annual Goals, Quarterly Rocks, Flywheel, Promise, and Trends.</span></p><div class="return-prep"><a href="#pick4">← Back to 04 · A step toward a goal</a> &nbsp; <a href="#notes">Add notes</a></div></section><section id="b2-c5-part-3" class="part"><h3><span data-field="parts.2.heading">Defining Purpose and Pinnacle</span></h3><p><span data-field="parts.2.body">Purpose is a short statement explaining why the company exists. It should be compelling and clear. The Pinnacle is the ultimate long term goal, often a binary target. For example, helping a specific number of clients within a set timeframe. This goal should be challenging enough to drive innovation and strategic thinking. It serves as the top of the mountain that guides all other planning efforts.</span></p></section><section id="b2-c5-part-4" class="part"><h3><span data-field="parts.3.heading">Breaking Down Goals into Rocks</span></h3><p><span data-field="parts.3.body">Long term goals are broken into milestones and annual goals. These are further divided into ninety day objectives called Rocks. Rocks must be F.A.S.T.: Frequently discussed, Ambitious, Specific (done or not done) and Transparent (progress visible to all). The author emphasizes that people cannot focus on too many items at once. Limiting the number of active Rocks helps maintain momentum and prevents the team from spreading resources too thin across too many projects. We recommend selecting 3 to 5 Annual Goals for the company. For Rocks, executives should have 1 to 3, while others should have 1 to 2. Each Rock must have a single owner. Rocks are reset at the Quarterly Summit. A company with 128 goals completed only 2, but after narrowing focus, they achieved 4 of 5 Annual Goals.</span></p><div class="return-prep"><a href="#pick5">← Back to 05 · A priority with a finish line</a> &nbsp; <a href="#notes">Add notes</a></div></section><section id="b2-c5-part-5" class="part"><h3><span data-field="parts.4.heading">Flywheel and Customer Promise</span></h3><p><span data-field="parts.4.body">The Flywheel represents a graphical depiction of the operational loop that generates accelerating force. It illustrates how various functional elements mutually strengthen one another. The Promise is the precise assurance extended to clients. It establishes the unique differentiator for the organization. Both instruments facilitate the alignment of internal execution with external value provision. They direct the workforce toward the highest leverage tasks that promote lasting expansion and client contentment.</span></p></section><section class="example" id="b2-c5-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A software firm sets a Pinnacle to serve 500 clients in six years. Their Milestone targets 100 new accounts in three years. The Annual Goal is to launch a reliable onboarding tool. The product lead owns a 90 day Rock to deliver a working onboarding beta to 20 pilot clients by the next Quarterly Summit. This specific action directly supports the client target by making the product easier to use. The Promise of reliability guides the scope decisions. By linking the daily work to the long term vision, the team avoids scope creep. This focused approach helps them meet the client target and supports the broader organizational strategy.</span></p></section>
+        <section class="quiz" id="b2-c5-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c5-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the primary function of the Pinnacle?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">It serves as the ultimate long term goal that guides all strategic decisions and provides a clear direction for the entire organization to follow.</span></p></div>
+            </details><details class="question" id="b2-c5-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">Why are Rocks limited to ninety days?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">The authors observed that people cannot maintain focus on specific objectives for more than ninety days, necessitating a reset of these priorities at each Quarterly Summit.</span></p></div>
+            </details><details class="question" id="b2-c5-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How does the Flywheel help with goal setting?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">It identifies the key drivers of business growth. By understanding these drivers, teams can select goals and Rocks that directly impact the most critical parts of the business model.</span></p></div>
+            </details></section></article><article id="b2-c6" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 6</span><span class="time">5 min read</span></div>
+        <h2><span data-field="title">How do simple checklists improve business consistency?</span></h2>
+      </header><p class="lead"><span data-field="lead">Playbooks are concise checklists that define critical steps for major processes. They replace chaotic individual methods with shared standards. This approach reduces confusion and supports scalable growth. The goal is clarity, not rigid control.</span></p><section id="b2-c6-part-1" class="part"><h3><span data-field="parts.0.heading">Defining the Core Concept</span></h3><p><span data-field="parts.0.body">A playbook is a high level list of essential actions for a specific job function. It is not a massive manual containing every detail. Instead, it outlines the critical steps required to complete a task successfully. This structure helps teams move from individual habits to shared standards. The focus remains on what must happen, rather than how every minor action is performed. This simplicity allows for easier adoption and clearer accountability across the organization.</span></p></section><section id="b2-c6-part-2" class="part"><h3><span data-field="parts.1.heading">Solving Operational Chaos</span></h3><p><span data-field="parts.1.body">Without shared standards, departments often operate in isolation. One example involved a large client where project managers used different systems and metrics. This lack of alignment caused significant forecasting errors and financial strain. The company could not trust its own data. Establishing a unified playbook is intended to create a single source of truth. This approach aims to reduce confusion and improve the reliability of financial projections. Consistency in reporting helps leadership make better decisions based on accurate information.</span></p></section><section id="b2-c6-part-3" class="part"><h3><span data-field="parts.2.heading">Addressing Resistance to Documentation</span></h3><p><span data-field="parts.2.body">Some employees view undocumented knowledge as a form of job security. They may resist writing down their processes because they fear becoming replaceable. However, documenting these steps often reveals inefficiencies. In one case, a team found that a large portion of their work was unnecessary. This discovery allowed them to advance to more meaningful roles. The process did not eliminate their jobs but rather improved their value. Sharing knowledge benefits the entire organization by reducing bottlenecks and improving overall efficiency.</span></p></section><section id="b2-c6-part-4" class="part"><h3><span data-field="parts.3.heading">Creating and Rolling Out Plays</span></h3><p><span data-field="parts.3.body">Developing a playbook demands phased implementation over instant full-scale launch. Begin by addressing the most severe operational constraints. Engage staff in defining high-level checklist steps to foster commitment and accountability. While unanimous agreement is unnecessary, every participant needs to grasp the rationale behind each action. A gradual rollout permits continuous adjustment and collection of useful performance data. This systematic approach may result in final workflows that are practical, robust, and aligned with the long-term capacity of the team.</span></p></section><section id="b2-c6-part-5" class="part"><h3><span data-field="parts.4.heading">Continuous Improvement and Review</span></h3><p><span data-field="parts.4.body">Playbooks operate as dynamic operational frameworks rather than fixed historical records. Routine evaluation and revision are essential to maintain relevance and usefulness. When technology and market environments change, internal processes must adapt to reflect current conditions. A company that neglected document updates for ten years experienced substantial attrition of key personnel. Scheduled review periods assist managers in spotting redundancies and eliminating ineffective methods. Teams can use the holes in the bucket exercise to identify fixable problems by asking where time or money is wasted, what work causes complaints, what makes life harder, and what seems stupid. After giving teams five to seven minutes to list these items, the group prioritizes which issues to tackle first. This continuous refinement cycle may keep the playbook a robust support tool for strategic objectives while adjusting to new operational requirements.</span></p></section><section id="b2-c6-part-6" class="part"><h3><span data-field="parts.5.heading">Plays vs Procedures</span></h3><p><span data-field="parts.5.body">A play targets a clear goal. A policy lists detailed rules. Mixing them causes confusion. Every play needs a set aim and a way to measure success. One person should own each play. This person handles updates and approval. Teams focus on the goal. Policies cover the method. This split stops heavy paperwork. It keeps documents useful for daily work. Clear roles help maintain order. This setup supports smooth operations. It avoids mixing distinct tasks. The result is better clarity.</span></p></section><section id="b2-c6-part-7" class="part"><h3><span data-field="parts.6.heading">Alignment and Compliance</span></h3><p><span data-field="parts.6.body">Shared alignment extends beyond grasping individual procedures. It demands collective consent on strategic moves, steady execution of those moves, and organizational tracking of adherence. This final component keeps the framework from becoming static paperwork, embedding it instead into the daily operational flow.</span></p></section><section class="example" id="b2-c6-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">Consider a marketing team that lacks a standard for lead tracking. They use different spreadsheets, causing data loss. The playbook defines a single CRM entry point. The team struggles with the new requirement, feeling it is slow. The manager observes the friction and adjusts the workflow to automate data entry. This reduces manual effort and improves accuracy. The team now has a reliable source of lead data, which supports better sales forecasting and resource allocation.</span></p></section>
+        <section class="quiz" id="b2-c6-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c6-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the primary difference between a playbook and a detailed manual?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">A playbook is a concise checklist of critical steps, while a manual contains exhaustive details for every action. The playbook focuses on what must be done, not how every minor task is executed.</span></p></div>
+            </details><details class="question" id="b2-c6-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">Why might employees resist documenting their processes?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">They may view their unique knowledge as job security. Documenting their work could make them seem replaceable. However, this resistance often hides inefficiencies that, when addressed, can lead to career advancement and better organizational performance.</span></p></div>
+            </details><details class="question" id="b2-c6-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How should a team approach rolling out a new playbook?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">Leaders must engage the workforce in the formulation of procedural steps to secure both comprehension and active participation. Achieving total consensus is not a prerequisite for successful implementation. However, it is critical that every individual grasps the underlying intent and strategic value of the newly introduced workflow. This shared understanding forms the foundation for effective adoption and reduces resistance to change.</span></p></div>
+            </details></section></article><article id="b2-c7" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 7</span><span class="time">5 min read</span></div>
+        <h2><span data-field="title">Measuring Success Through Structure</span></h2>
+      </header><p class="lead"><span data-field="lead">Organizations often lack clear metrics, leaving teams unsure of their success. This chapter introduces structured accountability through Scoreboards, Rocks, and Essential Meetings. By tracking leading indicators and setting ambitious 90-day objectives, companies can replace ambiguity with clarity. These tools ensure everyone knows their role, expectations, and progress, transforming vague efforts into measurable, actionable results.</span></p><section id="b2-c7-part-1" class="part"><h3><span data-field="parts.0.heading">The problem of missing referees</span></h3><p><span data-field="parts.0.body">The chapter opens with a football analogy where fans cheer but lack a scoreboard or referees. This mirrors organizations where teams are active but cannot confirm their standing. The author argues that performance requires structured accountability, ensuring everyone knows who is doing what, what good looks like, and what mutual expectations are. Ambiguity is the enemy; clarity is the goal. Without these definitions, teams cannot determine if they won the day, week, or year.</span></p></section><section id="b2-c7-part-2" class="part"><h3><span data-field="parts.1.heading">Scoreboards reveal the score</span></h3><p><span data-field="parts.1.body">Winning or losing status is shown via daily or weekly tracked figures. Weekly reviews offer fifty-two correction chances, contrasting with twelve monthly points. Leading indicators are controllable actions that predict future results, unlike lagging outcomes. One client monitored a single figure: daily activity per person. Revenue goals faced danger whenever this count fell under eight. Objective data replaces subjective talk, boosting accountability and revealing problems quicker than opinions. Each number on the Scoreboard must be owned by exactly one person who reports whether they are on or off track. Common mistakes include waiting for perfect data, overcomplicating the tracking, or using too many numbers. A client reduced their metrics from eighty-five to twelve, improving focus. Teams should review their Scoreboard quarterly to ask which numbers are meaningful, which they can impact, and whether they are measuring leading or lagging indicators.</span></p></section><section id="b2-c7-part-3" class="part"><h3><span data-field="parts.2.heading">Rocks drive 90-day progress</span></h3><p><span data-field="parts.2.body">Business progress is driven by ninety-day goals called Rocks. These must be F.A.S.T: Frequently discussed, Ambitious, Specific, and Transparent. Resources, cash, and hours are directed by these priorities. Target at least eighty percent completion; lower rates suggest planning errors, while one hundred percent may indicate insufficient stretch. Each Rock covers about ninety days and is due at the Quarterly Summit, which may be scheduled around the team&#x27;s rhythm rather than fixed calendar dates.</span></p></section><section id="b2-c7-part-4" class="part"><h3><span data-field="parts.3.heading">Meetings require structure and focus</span></h3><p><span data-field="parts.3.body">Unclear agendas cause many gatherings to fail. A Scribe documents actions, while a Facilitator steers the session. Endless talk is prevented by requiring a next step for any unresolved item. Efficiency improves when participants say ELMO, standing for Enough, Let&#x27;s Move On. General meeting tips include starting and ending on time, arriving early, and coming prepared with Rock status and metrics. This format shifts gatherings from wasted hours to effective alignment and issue resolution.</span></p><div class="return-prep"><a href="#pick6">← Back to 06 · A meeting that stalls</a> &nbsp; <a href="#notes">Add notes</a></div></section><section id="b2-c7-part-5" class="part"><h3><span data-field="parts.4.heading">Essential meetings ensure accountability</span></h3><p><span data-field="parts.4.body">The group responsible for this model, Pinnacle, advises holding three core gatherings: a Weekly Tactical session, a Daily Stand-up, and a Financial and Rock Accountability Review. The Weekly Tactical takes place every week, runs between 60 and 90 minutes, includes the department or leadership group, and centers on mutual responsibility, monitoring tasks, and examining Rocks and Scoreboards. The majority of this time should address The List, which holds matters requiring collective judgment. To determine what belongs on The List, consider whether the issue is vital, if prior attempts were made, who holds the solution, and what support the group requires. The Daily Stand-up happens every day, lasts 15 minutes, involves the direct team, and functions to exchange updates and define next steps. Three prompts guide this: what occurred yesterday that the group must know, what will occur today that the group must know, and where obstacles exist or assistance is required. The Financial and Rock Accountability Review engages the Leadership Team to take ownership of all Rocks and enhance fiscal well-being. The exact cadence is not defined in the source, although certain groups disclose portions of financial data to all staff each quarter. These sessions build a disciplined setting where advancement is tracked, challenges are resolved, and the collective remains focused on its objectives.</span></p></section><section class="example" id="b2-c7-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A support team tracks the percentage of assigned customer cases with a documented follow-up attempt. The target is 90 percent. In Week 1, the team log shows 80 percent, a direct shortfall. The corrective action is a daily 10 minute review to ensure every case has a note. In Week 2, the recheck using the same definition shows 95 percent. This metric is a team controlled action. It does not measure customer satisfaction or resolution time, which are long run outcomes tracked separately. The weekly review allows the team to see the gap immediately and adjust their process. This demonstrates how a simple, controllable leading indicator drives accountability and rapid correction without relying on external variables or subjective interpretation of customer behavior.</span></p></section>
+        <section class="quiz" id="b2-c7-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c7-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What does structured accountability mean?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">Within the organization, mutual expectations, definitions of success, and individual responsibilities are clearly known to all.</span></p></div>
+            </details><details class="question" id="b2-c7-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">Why are weekly Scoreboards preferred over monthly ones?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">Weekly Scoreboards provide 52 opportunities to take corrective actions, allowing teams to react to leading indicators and adjust before problems become major.</span></p></div>
+            </details><details class="question" id="b2-c7-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How should a team handle a meeting that is going off track?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">The Facilitator should steer the session back to the agenda, and the team should explicitly define the next step for any unresolved item. If the discussion stalls, the group can invoke ELMO to end the topic and move forward, ensuring that time is spent on actionable progress rather than endless debate.</span></p></div>
+            </details></section></article><article id="b2-c8" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 8</span><span class="time">3 min read</span></div>
+        <h2><span data-field="title">How does profit drive organizational health?</span></h2>
+      </header><p class="lead"><span data-field="lead">Profit is the financial remainder after expenses leave revenue. It funds operations, rewards staff, and signals performance. Ignoring it risks insolvency. Understanding this metric aligns teams and prevents dangerous misconceptions about business margins.</span></p><section id="b2-c8-part-1" class="part"><h3><span data-field="parts.0.heading">The Reality of Margins</span></h3><p><span data-field="parts.0.body">Many employees assume profit equals thirty to fifty percent of sales. This belief is rarely accurate. Actual margins often sit in single digits. A lumber company with strong revenue but ignored profits nearly failed. This disconnect happens because staff rarely see financial data. Without visibility, people invent numbers, usually missing the true financial pressure the business faces.</span></p></section><section id="b2-c8-part-2" class="part"><h3><span data-field="parts.1.heading">Positive Tension and Motivation</span></h3><p><span data-field="parts.1.body">Profit creates a healthy competitive spirit. The Yerkes Dodson Law suggests performance peaks under moderate stress. Too little pressure leads to entitlement. Too much creates fear. Focusing on profit provides a clear target. It transforms abstract goals into tangible outcomes. This shared objective encourages teams to seek efficiency and innovation, fostering a culture where everyone contributes to the final score.</span></p></section><section id="b2-c8-part-3" class="part"><h3><span data-field="parts.2.heading">Strategic Decision Making</span></h3><p><span data-field="parts.2.body">Profit guides external relationships and internal investments. It helps determine which customers are worth serving. It informs pricing strategies and sourcing choices. When teams understand how their actions affect the bottom line, they make better operational decisions. This awareness encourages small improvements, like reducing waste or speeding up delivery. These incremental gains accumulate, strengthening the company ability to reinvest in technology and growth.</span></p></section><section id="b2-c8-part-4" class="part"><h3><span data-field="parts.3.heading">Small Changes Matter</span></h3><p><span data-field="parts.3.body">Minor adjustments can significantly impact financial results. A one percent improvement in productivity or delivery speed adds value. The concept of the impact of one highlights this principle. Teams should seek simple, measurable changes rather than complex overhauls. Focus on magnitude of impact. Do not overcomplicate calculations. A general quantitative figure is sufficient to drive action. This approach keeps the process accessible and actionable for all departments.</span></p></section><section class="example" id="b2-c8-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A shipping team aims to reduce package handling time by one minute per unit. They map the current process and identify a redundant scanning step. Removing this step saves time. However, initial trials show a slight increase in mislabeling errors. The team adjusts by adding a quick visual check. This balances speed with accuracy. The result is a measurable cost reduction without sacrificing quality. This demonstrates how small, targeted changes improve profit margins.</span></p></section>
+        <section class="quiz" id="b2-c8-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c8-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the typical profit margin for most businesses?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">Most businesses operate with single digit profit margins. This is significantly lower than the thirty to fifty percent many employees incorrectly assume. This gap highlights the need for better financial transparency and education within organizations.</span></p></div>
+            </details><details class="question" id="b2-c8-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">How does positive tension relate to performance?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">Positive tension refers to the optimal level of stress that maximizes productivity. Too little leads to complacency. Too much causes anxiety. Profit targets can create this healthy pressure, motivating teams to perform better without inducing fear or entitlement.</span></p></div>
+            </details><details class="question" id="b2-c8-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How can a team apply the impact of one concept?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">Teams can identify one small process improvement, such as reducing a step in a workflow. They measure the time or cost saved. This simple change, when scaled, can significantly improve profit margins. It encourages continuous, manageable improvement rather than large, risky overhauls.</span></p></div>
+            </details></section></article><article id="b2-c9" tabindex="-1" class="volume-2">
+      <header class="chapter-head">
+        <div class="overline"><span>Enjoy the Climb &nbsp;/&nbsp; Chapter 9</span><span class="time">3 min read</span></div>
+        <h2><span data-field="title">How does the Pinnacle system help a team move from base camp to the summit?</span></h2>
+      </header><p class="lead"><span data-field="lead">The chapter presents a structured operating system designed to align strategy, structure, and culture. It argues that consistent use of specific tools helps organizations outperform competitors by creating a repeatable path toward industry leadership.</span></p><section id="b2-c9-part-1" class="part"><h3><span data-field="parts.0.heading">Core Framework and Expectations</span></h3><p><span data-field="parts.0.body">Each person should learn the tools, join in, add value, maintain a steady meeting routine with set topics, and raise queries. This keeps the method distinct, sensible, and not just a passing fad. Steady input from the group helps the company direct its results.</span></p></section><section id="b2-c9-part-2" class="part"><h3><span data-field="parts.1.heading">Five Pillars of Operation</span></h3><p><span data-field="parts.1.body">The system divides into five areas. People focuses on talent placement and accountability. Purpose sets the vision. Playbooks define processes. Perform tracks weekly progress. Profit measures financial results. Each pillar has specific tools like scoreboards or strategic plans. These components work together to create a cohesive operational rhythm that guides daily actions and long term goals.</span></p></section><section id="b2-c9-part-3" class="part"><h3><span data-field="parts.2.heading">Self Assessment and Targets</span></h3><p><span data-field="parts.2.body">A twenty item assessment rates each pillar from one to five. The target score is at least eighty out of one hundred. This metric helps identify weak areas for immediate improvement. The assessment encourages teams to find low hanging fruit. It serves as a diagnostic tool to gauge current alignment with the proposed operating system and highlight gaps in execution. Readers should also complete Appendix A, a 20-item agree/disagree survey on how well Pinnacle and plans are communicated, and identify about 5 areas to improve.</span></p></section><section id="b2-c9-part-4" class="part"><h3><span data-field="parts.3.heading">Commitment and Realistic Outcomes</span></h3><p><span data-field="parts.3.body">Achieving peak performance remains uncertain yet becomes significantly more probable when individuals completely adopt the proposed framework. The material highlights that attaining the highest tier demands rigorous labor and sustained dedication. It clearly separates passive expectation from deliberate action aimed at realizing goals. The path is characterized as arduous yet fulfilling, necessitating that everyone rely on the Guide and available instruments to traverse difficulties and preserve forward progress throughout the entire operational cycle.</span></p></section><section id="b2-c9-part-5" class="part"><h3><span data-field="parts.4.heading">Meeting Quality Feedback</span></h3><p><span data-field="parts.4.body">Attendees score each Essential Meeting and Summit using a 1–6 or 1–10 scale. Higher numbers indicate a better meeting.</span></p></section><section class="example" id="b2-c9-example"><h3 class="eyebrow"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 12l10 10 10-10L12 2Zm0 6v8m-4-4h8"/></svg>Worked example</h3>
+        <p><span data-field="example.body">A small agency scores three on People. They implement an accountability chart to clarify roles. After two weeks, confusion remains because the chart is too complex. They simplify it to three key responsibilities per person. This adjustment reduces overlap and improves clarity. The team now understands who owns each task, leading to better weekly performance and higher trust among members.</span></p></section>
+        <section class="quiz" id="b2-c9-quiz" aria-label="Self-test">
+        <div class="row"><h3>Test yourself</h3><button type="button" class="small js-only toggle">Show all answers</button></div><details class="question" id="b2-c9-q1">
+            <summary><span class="ordinal">01</span><span data-field="quiz.0.q">What is the primary purpose of the Playbooks pillar?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.0.a">Playbooks means defining, optimizing and following key Plays, which are short checklists of critical steps.</span></p></div>
+            </details><details class="question" id="b2-c9-q2">
+            <summary><span class="ordinal">02</span><span data-field="quiz.1.q">Why is the target score set at eighty?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.1.a">The book sets at least 80 as the target and 100 as the ultimate goal. Note that it does not explain why.</span></p></div>
+            </details><details class="question" id="b2-c9-q3">
+            <summary><span class="ordinal">03</span><span data-field="quiz.2.q">How does the chapter describe the relationship between effort and success?</span></summary>
+            <div class="answer"><span class="eyebrow">Answer</span><p><span data-field="quiz.2.a">The statement asserts that favorable outcomes are not assured but become substantially more probable when the collective group fully commits to the framework and maintains steady effort to surmount existing barriers.</span></p></div>
+            </details></section></article>
+    <footer><a class="cross" href="#prep">Back to Day 2 prep</a><a href="#top"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg>Back to top</a></footer>
+  </main>
+</div>
+<dialog id="finder" aria-label="Search this page">
+  <div class="find-row"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Zm-2 4.5 6 6"/></svg><input type="search" id="query" aria-label="Search text" placeholder="Search all chapters" autocomplete="off">
+    <button class="icon-button" aria-label="Close search" id="close"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <p id="status" role="status"></p><div id="results"></div>
+</dialog>
+<script>(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const all = (q, node = document) => Array.from(node.querySelectorAll(q));
+  const articles = all('article');
+  const toc = all('a[data-target]');
+  const menu = $('menu'), side = $('contents'), finder = $('finder'), query = $('query');
+  const mobile = matchMedia('(max-width:970px)');
+  const bar = document.querySelector('.bar');
+  let active, menuOpen = false;
+
+  function setMenu(value) {
+    menuOpen = !!value && mobile.matches;
+    side.classList.toggle('show', menuOpen);
+    menu.setAttribute('aria-expanded', String(menuOpen));
+    if (menuOpen) (side.querySelector('[aria-current]') || toc[0]).focus();
+  }
+  menu.onclick = () => setMenu(!menuOpen);
+  document.addEventListener('click', ev => {
+    if (menuOpen && !menu.contains(ev.target) &&
+        (!side.contains(ev.target) || ev.target.closest('a'))) setMenu(false);
+  });
+  document.addEventListener('focusin', ev => {
+    if (menuOpen && ev.target !== menu && !side.contains(ev.target)) setMenu(false);
+  });
+  mobile.addEventListener('change', () => setMenu(false));
+
+  function updateReading() {
+    const end = document.documentElement.scrollHeight - innerHeight;
+    $('progress').style.transform = 'scaleX(' + Math.min(1, Math.max(0, scrollY / Math.max(1, end))) + ')';
+    let index = -1;
+    const line = bar.offsetHeight + innerHeight * .23;
+    for (let i = 0; i < articles.length; i++) {
+      if (articles[i].querySelector('header').getBoundingClientRect().top > line) break;
+      index = i;
+    }
+    if (end > 0 && scrollY > end - 5) index = articles.length - 1;
+    if (active === index) return;
+    if (toc[active]) toc[active].removeAttribute('aria-current');
+    active = index;
+    if (!toc[index]) return;
+    const a = toc[index];
+    a.setAttribute('aria-current', 'location');
+    if (mobile.matches) return;
+    const offset = a.getBoundingClientRect().top - side.getBoundingClientRect().top;
+    if (offset < 0 || offset + a.offsetHeight > side.clientHeight) {
+      side.scrollTop += offset - side.clientHeight / 2;
+    }
+  }
+  let pending = 0;
+  function schedule() {
+    if (!pending) pending = requestAnimationFrame(() => { pending = 0; updateReading(); });
+  }
+  addEventListener('scroll', schedule, {passive:true});
+  addEventListener('resize', schedule);
+  addEventListener('load', schedule);
+  $('type').onclick = () => {
+    const on = $('type').getAttribute('aria-pressed') !== 'true';
+    $('type').setAttribute('aria-pressed', String(on));
+    document.documentElement.style.setProperty('--reading', on ? '1.42rem' : '');
+    schedule();
+  };
+  all('.quiz').forEach(quiz => {
+    const details = all('details', quiz), button = quiz.querySelector('.toggle');
+    const expanded = () => details.every(d => d.open);
+    function label() {
+      button.textContent = expanded() ? 'Hide all answers' : 'Show all answers';
+      schedule();
+    }
+    button.onclick = () => {
+      const state = !expanded();
+      details.forEach(d => d.open = state);
+      label();
+    };
+    details.forEach(d => d.addEventListener('toggle', label));
+  });
+  let restore = [];
+  $('print').onclick = () => window.print();
+  addEventListener('beforeprint', () => {
+    restore = all('details:not([open])');
+    restore.forEach(d => d.open = true);
+  });
+  addEventListener('afterprint', () => { restore.forEach(d => d.open = false); restore = []; });
+
+  const index = [];
+  articles.forEach(article => {
+    const heading = article.querySelector('.overline span').textContent.trim();
+    const fields = all('[data-field], [data-note], .record h2, .record .note dd:not([data-note])', article);
+    fields.forEach(node => {
+      const content = node.textContent.trim().replace(/\s+/g, ' ');
+      index.push({node, heading, content, searchable:content.toLowerCase()});
+    });
+  });
+  const resultList = $('results');
+  let blinkTarget, clearBlink;
+  function locate(entry) {
+    finder.close();
+    const target = entry.node.closest('[id]');
+    const detail = entry.node.closest('details');
+    if (detail) detail.open = true;
+    if (location.hash !== '#' + target.id) location.hash = target.id;
+    if (blinkTarget) blinkTarget.classList.remove('found');
+    clearTimeout(clearBlink);
+    blinkTarget = entry.node;
+    blinkTarget.classList.add('found');
+    blinkTarget.setAttribute('tabindex', '-1');
+    blinkTarget.focus({preventScroll:true});
+    blinkTarget.scrollIntoView({block:'center'});
+    clearBlink = setTimeout(() => blinkTarget.classList.remove('found'), 2600);
+  }
+  function search() {
+    const term = query.value.trim().replace(/\s+/g, ' ').toLowerCase();
+    resultList.replaceChildren();
+    resultList.scrollTop = 0;
+    if (term.length === 0) {
+      $('status').textContent = 'Type a word or phrase. Press Enter for the first match.';
+      return;
+    }
+    let count = 0;
+    for (const entry of index) {
+      const pos = entry.searchable.indexOf(term);
+      if (pos < 0) continue;
+      count++;
+      const a = document.createElement('a');
+      a.href = '#' + entry.node.closest('[id]').id;
+      const strong = document.createElement('strong');
+      strong.textContent = entry.heading;
+      const match = document.createElement('mark');
+      const end = pos + term.length;
+      match.textContent = entry.content.slice(pos, end);
+      a.append(strong, (pos > 46 ? '…' : '') + entry.content.slice(Math.max(0, pos-46),pos),
+               match, entry.content.slice(end, end+82) + (end+82 < entry.content.length ? '…' : ''));
+      a.onclick = ev => { ev.preventDefault(); locate(entry); };
+      resultList.append(a);
+    }
+    $('status').textContent = count === 0 ? 'No matches. Try a shorter phrase.' :
+      count === 1 ? '1 matching passage' : count + ' matching passages';
+  }
+  function openSearch() {
+    setMenu(false);
+    if (!finder.open) finder.showModal();
+    query.focus();
+    query.select();
+    search();
+  }
+  $('find').onclick = openSearch;
+  $('close').onclick = () => finder.close();
+  query.oninput = search;
+  finder.addEventListener('keydown', ev => {
+    if (ev.key === 'Enter' && ev.target === query) {
+      ev.preventDefault();
+      resultList.firstElementChild?.click();
+    } else if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+      ev.preventDefault();
+      const list = [query, ...all('a', resultList)];
+      const delta = ev.key === 'ArrowDown' ? 1 : -1;
+      list[(list.indexOf(ev.target) + list.length + delta) % list.length].focus();
+    }
+  });
+  document.addEventListener('keydown', ev => {
+    if (finder.open || ev.target.isContentEditable) return;
+    if (ev.key === 'Escape' && menuOpen) { setMenu(false); menu.focus(); }
+    if (ev.key === '/' && !ev.metaKey && !ev.ctrlKey && !ev.altKey) {
+      ev.preventDefault();
+      openSearch();
+    }
+  });
+  document.body.classList.add('active');
+  all('.js-only').forEach(n => n.classList.add('on'));
+  schedule();
+})();
+</script>
+</body></html>
